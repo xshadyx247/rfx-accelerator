@@ -1,0 +1,3 @@
+{
+  "text": "1 Introduction\nThis proposal describes the service.\n\n2 Security Requirements\nThe vendor shall encrypt data at rest. The system must support audit logging. Optional features may be proposed.\n\nSection 3 Implementation\nTraining is required for administrators."
+}

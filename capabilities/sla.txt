@@ -1,0 +1,1 @@
+We provide a 99.9% uptime SLA backed by proactive monitoring and alerting. Critical incidents are acknowledged within 1 hour and resolved within defined timelines. SLA performance is continuously tracked and reported to stakeholders.

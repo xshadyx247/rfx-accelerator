@@ -1,0 +1,1 @@
+Our solution is built on cloud-native architecture enabling horizontal and vertical scalability. It can handle increasing workloads without compromising performance.

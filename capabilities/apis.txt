@@ -1,0 +1,1 @@
+Our platform offers robust RESTful APIs for integration and extensibility. APIs are well-documented, secure, and support authentication mechanisms such as OAuth 2.0.

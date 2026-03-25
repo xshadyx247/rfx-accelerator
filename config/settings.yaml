@@ -1,0 +1,7 @@
+project:
+  name: rfx-accelerator
+paths:
+  raw_data: data/raw
+  intermediate_data: data/intermediate
+  outputs: data/outputs
+

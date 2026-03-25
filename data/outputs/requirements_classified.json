@@ -1,0 +1,115 @@
+{
+  "source_requirement_count": 95,
+  "classified_requirement_count": 6,
+  "categories": {
+    "Administrative": 5,
+    "Commercial": 1
+  },
+  "timing_summary": {
+    "classification_total_seconds": 34.289
+  },
+  "requirements": [
+    {
+      "block_id": "1.1.2-1",
+      "section_number": "1.1.2",
+      "heading": "Proposals in response to this NRFP must be sent via email as an attachment to the email. All",
+      "text": "documents submitted as part of the Proposal must be included in the attachment to the email\nsubmission.",
+      "is_requirement": true,
+      "keywords": [
+        "must"
+      ],
+      "classification": {
+        "category": "Administrative",
+        "complexity": 1
+      },
+      "timing": {
+        "classification_seconds": 5.3909
+      }
+    },
+    {
+      "block_id": "1.1.3-1",
+      "section_number": "1.1.3",
+      "heading": "NRFP Contact Person:",
+      "text": "For clarification or additional information, Proponents shall only contact the person listed\nbelow.",
+      "is_requirement": true,
+      "keywords": [
+        "shall"
+      ],
+      "classification": {
+        "category": "Administrative",
+        "complexity": 1
+      },
+      "timing": {
+        "classification_seconds": 3.3292
+      }
+    },
+    {
+      "block_id": "2.2.2-7",
+      "section_number": "2.2.2",
+      "heading": "Each Proponent shall make full disclosure of any actual or potential conflict of interest arising",
+      "text": "Disclosure of any such actual or potential conflict of interest shall be made in writing with\nthe Proponent's response.",
+      "is_requirement": true,
+      "keywords": [
+        "shall"
+      ],
+      "classification": {
+        "category": "Administrative",
+        "complexity": 1
+      },
+      "timing": {
+        "classification_seconds": 5.0754
+      }
+    },
+    {
+      "block_id": "2.2.3-2",
+      "section_number": "2.2.3",
+      "heading": "This NRFP shall be governed by the laws of the Province of Alberta and the laws of Canada",
+      "text": "The courts of the Province of Alberta shall have exclusive jurisdiction over this\nNRFP.",
+      "is_requirement": true,
+      "keywords": [
+        "shall"
+      ],
+      "classification": {
+        "category": "Commercial",
+        "complexity": 1
+      },
+      "timing": {
+        "classification_seconds": 4.7438
+      }
+    },
+    {
+      "block_id": "2.2.6-1",
+      "section_number": "2.2.6",
+      "heading": "Proposals shall be irrevocable for sixty (60) days following the closing of the NRFP and the",
+      "text": "proposals shall be retained by the Town of Canmore.",
+      "is_requirement": true,
+      "keywords": [
+        "shall"
+      ],
+      "classification": {
+        "category": "Administrative",
+        "complexity": 1
+      },
+      "timing": {
+        "classification_seconds": 7.1949
+      }
+    },
+    {
+      "block_id": "2.5.1-1",
+      "section_number": "2.5.1",
+      "heading": "The Town of Canmore reserves the right to reject any or all responses. Without limiting the",
+      "text": "generality of the foregoing, the Town of Canmore may reject any response which it deems:\na)\nb)\nis incomplete, obscure, irregular, unrealistic or noncompliant;\nhas erasures, ambiguities, inconsistency or corrections; or\nfails to complete, or provide any information required by, any provision of this\nNRFP.\nc)\nFurther, a response may be rejected on the basis of the Town of Canmore's\nunderstanding of the Proponent's past record of work, its general reputation, its financial\ncapabilities, the completion schedule or a failure to comply with any applicable law.",
+      "is_requirement": true,
+      "keywords": [
+        "required"
+      ],
+      "classification": {
+        "category": "Administrative",
+        "complexity": 2
+      },
+      "timing": {
+        "classification_seconds": 8.5548
+      }
+    }
+  ]
+}

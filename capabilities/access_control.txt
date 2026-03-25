@@ -1,0 +1,1 @@
+We implement fine-grained access control using role-based and attribute-based mechanisms. User permissions are managed centrally to ensure security and compliance.

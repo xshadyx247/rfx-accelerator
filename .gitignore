@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+secrets/
+data/raw/temp_*.pdf
+data/intermediate/chunks/
+data/outputs/*.log

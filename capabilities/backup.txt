@@ -1,0 +1,1 @@
+We perform regular automated backups with secure storage and retention policies. Backup processes are tested periodically to ensure data recoverability.

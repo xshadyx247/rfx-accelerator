@@ -1,0 +1,1 @@
+We have a comprehensive disaster recovery strategy including data backups, failover mechanisms, and recovery procedures. Recovery Time Objective (RTO) and Recovery Point Objective (RPO) are clearly defined.

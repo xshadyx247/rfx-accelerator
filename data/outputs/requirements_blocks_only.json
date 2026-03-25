@@ -1,0 +1,57 @@
+{
+  "section_count": 3,
+  "block_count": 3,
+  "requirement_count": 2,
+  "blocks": [
+    {
+      "block_id": "BLOCK-1-1",
+      "section_number": "BLOCK-1",
+      "heading": "",
+      "text": "The bidder shall provide onboarding support.",
+      "is_requirement": true,
+      "keywords": [
+        "shall"
+      ]
+    },
+    {
+      "block_id": "BLOCK-2-1",
+      "section_number": "BLOCK-2",
+      "heading": "",
+      "text": "Optional references may be attached.",
+      "is_requirement": false,
+      "keywords": []
+    },
+    {
+      "block_id": "BLOCK-3-1",
+      "section_number": "BLOCK-3",
+      "heading": "",
+      "text": "Training is required for administrators.",
+      "is_requirement": true,
+      "keywords": [
+        "required"
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "block_id": "BLOCK-1-1",
+      "section_number": "BLOCK-1",
+      "heading": "",
+      "text": "The bidder shall provide onboarding support.",
+      "is_requirement": true,
+      "keywords": [
+        "shall"
+      ]
+    },
+    {
+      "block_id": "BLOCK-3-1",
+      "section_number": "BLOCK-3",
+      "heading": "",
+      "text": "Training is required for administrators.",
+      "is_requirement": true,
+      "keywords": [
+        "required"
+      ]
+    }
+  ]
+}

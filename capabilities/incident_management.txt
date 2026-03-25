@@ -1,0 +1,1 @@
+We follow a structured incident management process including detection, logging, prioritization, and resolution. Root cause analysis is conducted to prevent recurrence.

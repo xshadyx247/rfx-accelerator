@@ -1,0 +1,625 @@
+{
+  "source_requirements_file": "C:\\Download\\rfx-accelerator\\data\\outputs\\requirements.json",
+  "capability_index": "C:\\Download\\rfx-accelerator\\data\\outputs\\capabilities.jsonl",
+  "source_requirement_count": 95,
+  "requirement_count": 4,
+  "top_k": 5,
+  "final_top_k": 3,
+  "coverage_threshold": 0.75,
+  "retrieval_mode": "vertex",
+  "retrieval_weights": {
+    "semantic_weight": 0.7,
+    "keyword_weight": 0.3
+  },
+  "generation": {
+    "model": "gemini-2.5-flash",
+    "tone": "Technical"
+  },
+  "timing_summary": {
+    "classification_total_seconds": 19.7536,
+    "retrieval_total_seconds": 4.3309,
+    "rerank_total_seconds": 50.9809,
+    "generation_total_seconds": 62.46,
+    "matching_total_seconds": 117.7725,
+    "end_to_end_total_seconds": 137.5254
+  },
+  "vertex": {
+    "endpoint_id": "7863856695435329536",
+    "deployed_index_id": "rfx-capability-deployment"
+  },
+  "results": [
+    {
+      "block_id": "1.1.2-1",
+      "section_number": "1.1.2",
+      "heading": "Proposals in response to this NRFP must be sent via email as an attachment to the email. All",
+      "text": "documents submitted as part of the Proposal must be included in the attachment to the email\nsubmission.",
+      "is_requirement": true,
+      "keywords": [
+        "must"
+      ],
+      "classification": {
+        "category": "Administrative",
+        "complexity": 1
+      },
+      "timing": {
+        "classification_seconds": 5.6986,
+        "retrieval_seconds": 1.293,
+        "rerank_seconds": 11.7368,
+        "generation_seconds": 14.6051,
+        "total_seconds": 33.3335,
+        "matching_loop_seconds": 27.6351
+      },
+      "retrieval_candidates": [
+        {
+          "id": "data_security.txt",
+          "topic": "data_security",
+          "text": "We implement enterprise-grade data security including encryption at rest (AES-256) and in transit (TLS 1.2+). Role-based access control ensures least privilege access.",
+          "semantic_score": 0.449012,
+          "keyword_score": 0.0,
+          "score": 0.507154
+        },
+        {
+          "id": "backup.txt",
+          "topic": "backup",
+          "text": "We perform regular automated backups with secure storage and retention policies. Backup processes are tested periodically to ensure data recoverability.",
+          "semantic_score": 0.44593,
+          "keyword_score": 0.0,
+          "score": 0.506075
+        },
+        {
+          "id": "disaster_recovery.txt",
+          "topic": "disaster_recovery",
+          "text": "We have a comprehensive disaster recovery strategy including data backups, failover mechanisms, and recovery procedures. Recovery Time Objective (RTO) and Recovery Point Objective (RPO) are clearly defined.",
+          "semantic_score": 0.438579,
+          "keyword_score": 0.0,
+          "score": 0.503503
+        },
+        {
+          "id": "customization.txt",
+          "topic": "customization",
+          "text": "Our solution supports extensive customization to meet specific business requirements. Configurations, workflows, and UI elements can be tailored without impacting core functionality.",
+          "semantic_score": 0.435648,
+          "keyword_score": 0.0,
+          "score": 0.502477
+        },
+        {
+          "id": "access_control.txt",
+          "topic": "access_control",
+          "text": "We implement fine-grained access control using role-based and attribute-based mechanisms. User permissions are managed centrally to ensure security and compliance.",
+          "semantic_score": 0.427648,
+          "keyword_score": 0.0,
+          "score": 0.499677
+        }
+      ],
+      "retrieved_capabilities": [
+        {
+          "id": "data_security.txt",
+          "topic": "data_security",
+          "text": "We implement enterprise-grade data security including encryption at rest (AES-256) and in transit (TLS 1.2+). Role-based access control ensures least privilege access.",
+          "semantic_score": 0.449012,
+          "keyword_score": 0.0,
+          "score": 0.507154
+        },
+        {
+          "id": "backup.txt",
+          "topic": "backup",
+          "text": "We perform regular automated backups with secure storage and retention policies. Backup processes are tested periodically to ensure data recoverability.",
+          "semantic_score": 0.44593,
+          "keyword_score": 0.0,
+          "score": 0.506075
+        },
+        {
+          "id": "disaster_recovery.txt",
+          "topic": "disaster_recovery",
+          "text": "We have a comprehensive disaster recovery strategy including data backups, failover mechanisms, and recovery procedures. Recovery Time Objective (RTO) and Recovery Point Objective (RPO) are clearly defined.",
+          "semantic_score": 0.438579,
+          "keyword_score": 0.0,
+          "score": 0.503503
+        }
+      ],
+      "reranking": {
+        "selected_ids": [
+          "data_security.txt",
+          "backup.txt",
+          "disaster_recovery.txt"
+        ],
+        "reasoning": "The requirement specifies the administrative method for proposal submission (via email as an attachment). None of the provided capabilities directly address the ability to send emails, create attachments, or manage proposal submission processes. 'data_security.txt' is chosen first due to its mention of 'encryption... in transit (TLS 1.2+)', which could be very loosely related to the security of data during email transmission. The remaining capabilities (backup, disaster recovery, customization, access control) are entirely irrelevant to the administrative requirement. Therefore, 'backup.txt' and 'disaster_recovery.txt' are selected next based solely on their slightly higher hybrid scores, acknowledging their lack of direct relevance."
+      },
+      "coverage": {
+        "max_score": 0.507154,
+        "weighted_score": 0.5061,
+        "top_scores": [
+          0.507154,
+          0.506075,
+          0.503503
+        ],
+        "score_gap": 0.001079,
+        "score_variance": 2e-06,
+        "threshold": 0.75,
+        "flag": "LOW_COVERAGE",
+        "confidence": "LOW"
+      },
+      "generated_response": {
+        "response": "Our current operational framework primarily emphasizes robust technical controls, encompassing data security protocols, comprehensive data backup strategies, and resilient disaster recovery mechanisms. However, the existing documented capabilities do not directly address the administrative requirement for external proposal submission via email attachments. Specifically, we currently lack explicit processes, formal documentation, or established communication flows pertaining to email submission protocols, precise attachment handling procedures, or systematic validation for ensuring all required documents are comprehensively included within a single attachment. This indicates a current focus on internal infrastructure rather than the detailed external delivery administration processes for this specific submission method.",
+        "key_capabilities": [
+          "Data Security Controls",
+          "Data Backup",
+          "Disaster Recovery"
+        ],
+        "fit": "Low",
+        "gap": "Absence of documented processes for external proposal submission via email attachments, including handling and comprehensive inclusion of documents.",
+        "analysis": {
+          "fit": "Low",
+          "matched_capabilities": [],
+          "strengths": [],
+          "gaps": [
+            "The provided capabilities do not address the administrative requirement concerning the method of proposal submission, specifically the use of email attachments for all documents. The available information focuses on technical infrastructure aspects (data security, backup, disaster recovery) rather than communication flow or delivery administration processes for external submissions.",
+            "There is no evidence within the capability context to describe the organization's processes or documentation around administrative requirements for submitting proposals, such as email submission protocols, attachment handling, or ensuring all documents are included within a single attachment."
+          ],
+          "grounding_summary": "The provided capabilities detail technical controls for data security, data backup, and disaster recovery, but offer no information regarding administrative processes for proposal submission via email attachments."
+        },
+        "coverage": {
+          "max_score": 0.507154,
+          "weighted_score": 0.5061,
+          "top_scores": [
+            0.507154,
+            0.506075,
+            0.503503
+          ],
+          "score_gap": 0.001079,
+          "score_variance": 2e-06,
+          "threshold": 0.75,
+          "flag": "LOW_COVERAGE",
+          "confidence": "LOW"
+        }
+      }
+    },
+    {
+      "block_id": "1.1.3-1",
+      "section_number": "1.1.3",
+      "heading": "NRFP Contact Person:",
+      "text": "For clarification or additional information, Proponents shall only contact the person listed\nbelow.",
+      "is_requirement": true,
+      "keywords": [
+        "shall"
+      ],
+      "classification": {
+        "category": "Administrative",
+        "complexity": 1
+      },
+      "timing": {
+        "classification_seconds": 3.707,
+        "retrieval_seconds": 0.9665,
+        "rerank_seconds": 10.6947,
+        "generation_seconds": 15.0432,
+        "total_seconds": 30.4114,
+        "matching_loop_seconds": 26.7047
+      },
+      "retrieval_candidates": [
+        {
+          "id": "access_control.txt",
+          "topic": "access_control",
+          "text": "We implement fine-grained access control using role-based and attribute-based mechanisms. User permissions are managed centrally to ensure security and compliance.",
+          "semantic_score": 0.421421,
+          "keyword_score": 0.0,
+          "score": 0.497497
+        },
+        {
+          "id": "governance.txt",
+          "topic": "governance",
+          "text": "We establish strong governance frameworks including policies, standards, and controls to ensure accountability, transparency, and compliance across operations.",
+          "semantic_score": 0.4198,
+          "keyword_score": 0.0,
+          "score": 0.49693
+        },
+        {
+          "id": "onboarding.txt",
+          "topic": "onboarding",
+          "text": "We follow a structured onboarding process including requirement workshops, stakeholder alignment, environment setup, and initial deployment. Dedicated onboarding support ensures smooth transition and faster time-to-value.",
+          "semantic_score": 0.373473,
+          "keyword_score": 0.047619,
+          "score": 0.495001
+        },
+        {
+          "id": "references.txt",
+          "topic": "references",
+          "text": "We have successfully delivered similar solutions across industries. Client references and case studies can be provided upon request to demonstrate our expertise and track record.",
+          "semantic_score": 0.411515,
+          "keyword_score": 0.0,
+          "score": 0.49403
+        },
+        {
+          "id": "support.txt",
+          "topic": "support",
+          "text": "We provide 24/7 support through multiple channels including email, chat, and phone. Our support team ensures timely resolution of issues with defined SLAs and escalation mechanisms.",
+          "semantic_score": 0.402842,
+          "keyword_score": 0.0,
+          "score": 0.490995
+        }
+      ],
+      "retrieved_capabilities": [
+        {
+          "id": "support.txt",
+          "topic": "support",
+          "text": "We provide 24/7 support through multiple channels including email, chat, and phone. Our support team ensures timely resolution of issues with defined SLAs and escalation mechanisms.",
+          "semantic_score": 0.402842,
+          "keyword_score": 0.0,
+          "score": 0.490995
+        },
+        {
+          "id": "governance.txt",
+          "topic": "governance",
+          "text": "We establish strong governance frameworks including policies, standards, and controls to ensure accountability, transparency, and compliance across operations.",
+          "semantic_score": 0.4198,
+          "keyword_score": 0.0,
+          "score": 0.49693
+        },
+        {
+          "id": "access_control.txt",
+          "topic": "access_control",
+          "text": "We implement fine-grained access control using role-based and attribute-based mechanisms. User permissions are managed centrally to ensure security and compliance.",
+          "semantic_score": 0.421421,
+          "keyword_score": 0.0,
+          "score": 0.497497
+        }
+      ],
+      "reranking": {
+        "selected_ids": [
+          "support.txt",
+          "governance.txt",
+          "access_control.txt"
+        ],
+        "reasoning": "The requirement specifies a single contact person for clarification, emphasizing controlled communication. 'support.txt' is the best fit as it describes structured handling of inquiries and information, aligning with the contact person's role. 'governance.txt' provides context on establishing policies and controls, which underpin the ability to designate and enforce a single point of contact. 'access_control.txt', while typically for systems, conceptually covers managing who has 'permission' to be contacted and how that is centrally managed."
+      },
+      "coverage": {
+        "max_score": 0.497497,
+        "weighted_score": 0.496828,
+        "top_scores": [
+          0.497497,
+          0.49693,
+          0.495001
+        ],
+        "score_gap": 0.000567,
+        "score_variance": 1e-06,
+        "threshold": 0.75,
+        "flag": "LOW_COVERAGE",
+        "confidence": "LOW"
+      },
+      "generated_response": {
+        "response": "Our current support framework, as outlined in 'support.txt', establishes multiple communication channels including email, chat, and phone, supported by internal governance and service level agreements for general inquiries and issue resolution. This system ensures managed communication flows and documented support interactions. However, we acknowledge the specific requirement for proponents to contact *only* a single, designated individual for clarification or additional information during the RFX process. While our existing infrastructure provides robust multi-channel support, it does not currently detail a dedicated pre-award communication protocol managed exclusively through an identified individual point of contact. Adapting our delivery administration to align with this singular contact requirement would necessitate establishing specific procedural documentation and governance mechanisms distinct from our standard multi-channel support operations.",
+        "key_capabilities": [
+          "Multi-channel support framework"
+        ],
+        "fit": "Low",
+        "gap": "Lack of a dedicated single point of contact and specific procedures for RFX pre-award communication.",
+        "analysis": {
+          "fit": "Low",
+          "matched_capabilities": [
+            "support.txt"
+          ],
+          "strengths": [],
+          "gaps": [
+            "The provided capabilities do not specify a mechanism for a single, designated point of contact for clarification or additional information specific to an RFX process.",
+            "While 'support.txt' mentions multiple channels for support (email, chat, phone) and a support team for issue resolution, this contradicts the requirement for Proponents to 'only contact the person listed below' for clarification, implying a single, specific point of contact rather than a general support system.",
+            "The capabilities do not provide evidence of established procedures or documentation for managing pre-award communication through a designated contact person."
+          ],
+          "grounding_summary": "The retrieved capabilities describe a general, multi-channel support system with SLAs and internal governance/access controls, but do not offer specific evidence for a single, designated contact person for clarification during an RFX process."
+        },
+        "coverage": {
+          "max_score": 0.497497,
+          "weighted_score": 0.496828,
+          "top_scores": [
+            0.497497,
+            0.49693,
+            0.495001
+          ],
+          "score_gap": 0.000567,
+          "score_variance": 1e-06,
+          "threshold": 0.75,
+          "flag": "LOW_COVERAGE",
+          "confidence": "LOW"
+        }
+      }
+    },
+    {
+      "block_id": "2.2.2-7",
+      "section_number": "2.2.2",
+      "heading": "Each Proponent shall make full disclosure of any actual or potential conflict of interest arising",
+      "text": "Disclosure of any such actual or potential conflict of interest shall be made in writing with\nthe Proponent's response.",
+      "is_requirement": true,
+      "keywords": [
+        "shall"
+      ],
+      "classification": {
+        "category": "Administrative",
+        "complexity": 1
+      },
+      "timing": {
+        "classification_seconds": 6.0011,
+        "retrieval_seconds": 1.2331,
+        "rerank_seconds": 18.0463,
+        "generation_seconds": 16.8936,
+        "total_seconds": 42.1741,
+        "matching_loop_seconds": 36.173
+      },
+      "retrieval_candidates": [
+        {
+          "id": "governance.txt",
+          "topic": "governance",
+          "text": "We establish strong governance frameworks including policies, standards, and controls to ensure accountability, transparency, and compliance across operations.",
+          "semantic_score": 0.462842,
+          "keyword_score": 0.0,
+          "score": 0.511995
+        },
+        {
+          "id": "compliance.txt",
+          "topic": "compliance",
+          "text": "We adhere to industry-standard compliance frameworks such as GDPR, ISO 27001, and SOC 2. Regular audits and controls ensure regulatory compliance and data protection.",
+          "semantic_score": 0.411182,
+          "keyword_score": 0.046512,
+          "score": 0.507867
+        },
+        {
+          "id": "onboarding.txt",
+          "topic": "onboarding",
+          "text": "We follow a structured onboarding process including requirement workshops, stakeholder alignment, environment setup, and initial deployment. Dedicated onboarding support ensures smooth transition and faster time-to-value.",
+          "semantic_score": 0.382678,
+          "keyword_score": 0.042553,
+          "score": 0.496703
+        },
+        {
+          "id": "incident_management.txt",
+          "topic": "incident_management",
+          "text": "We follow a structured incident management process including detection, logging, prioritization, and resolution. Root cause analysis is conducted to prevent recurrence.",
+          "semantic_score": 0.40375,
+          "keyword_score": 0.0,
+          "score": 0.491312
+        },
+        {
+          "id": "access_control.txt",
+          "topic": "access_control",
+          "text": "We implement fine-grained access control using role-based and attribute-based mechanisms. User permissions are managed centrally to ensure security and compliance.",
+          "semantic_score": 0.402922,
+          "keyword_score": 0.0,
+          "score": 0.491023
+        }
+      ],
+      "retrieved_capabilities": [
+        {
+          "id": "governance.txt",
+          "topic": "governance",
+          "text": "We establish strong governance frameworks including policies, standards, and controls to ensure accountability, transparency, and compliance across operations.",
+          "semantic_score": 0.462842,
+          "keyword_score": 0.0,
+          "score": 0.511995
+        },
+        {
+          "id": "compliance.txt",
+          "topic": "compliance",
+          "text": "We adhere to industry-standard compliance frameworks such as GDPR, ISO 27001, and SOC 2. Regular audits and controls ensure regulatory compliance and data protection.",
+          "semantic_score": 0.411182,
+          "keyword_score": 0.046512,
+          "score": 0.507867
+        },
+        {
+          "id": "access_control.txt",
+          "topic": "access_control",
+          "text": "We implement fine-grained access control using role-based and attribute-based mechanisms. User permissions are managed centrally to ensure security and compliance.",
+          "semantic_score": 0.402922,
+          "keyword_score": 0.0,
+          "score": 0.491023
+        }
+      ],
+      "reranking": {
+        "selected_ids": [
+          "governance.txt",
+          "compliance.txt",
+          "access_control.txt"
+        ],
+        "reasoning": "The requirement is about disclosing conflicts of interest. 'governance.txt' is selected first for its focus on 'transparency,' 'accountability,' and 'policies, standards, and controls,' which form the framework for managing and disclosing conflicts. 'compliance.txt' is second as conflict of interest disclosure is a core 'regulatory compliance' requirement. 'access_control.txt' is chosen as the third, albeit a weaker fit, due to its mention of 'compliance' in the context of security, which can indirectly relate to preventing and managing situations that could lead to conflicts of interest, making it the most relevant of the remaining options."
+      },
+      "coverage": {
+        "max_score": 0.511995,
+        "weighted_score": 0.507698,
+        "top_scores": [
+          0.511995,
+          0.507867,
+          0.496703
+        ],
+        "score_gap": 0.004128,
+        "score_variance": 4.2e-05,
+        "threshold": 0.75,
+        "flag": "LOW_COVERAGE",
+        "confidence": "LOW"
+      },
+      "generated_response": {
+        "response": "Our foundational governance framework establishes comprehensive policies, standards, and controls, essential for fostering accountability and transparency. While these core principles inherently support the rationale for conflict of interest disclosure, our current capabilities do not explicitly detail a specific, dedicated policy or process for such disclosures. However, leveraging this robust governance structure, we would establish and integrate the precise mechanisms for conflict of interest disclosure, ensuring adherence to requirements for written submissions provided with the Proponent's response. This includes developing the necessary documentation protocols and communication flows to administer this critical administrative requirement within our established compliance infrastructure.",
+        "key_capabilities": [
+          "governance.txt"
+        ],
+        "fit": "Low",
+        "gap": "Lack of explicitly detailed conflict of interest disclosure policy or process, and specific protocols for written submission with the Proponent's response.",
+        "analysis": {
+          "fit": "Low",
+          "matched_capabilities": [
+            "governance.txt"
+          ],
+          "strengths": [
+            "The 'governance.txt' capability indicates the establishment of strong governance frameworks including policies, standards, and controls to ensure accountability, transparency, and compliance. These foundational elements are essential for implementing and enforcing a conflict of interest disclosure policy.",
+            "The emphasis on 'accountability' and 'transparency' within the governance framework aligns with the core principles behind requiring conflict of interest disclosures."
+          ],
+          "gaps": [
+            "The provided capabilities do not explicitly mention 'conflict of interest' or any specific policy or process for its disclosure.",
+            "There is no evidence that directly addresses the requirement for such disclosure to be made 'in writing' or specifically 'with the Proponent's response'.",
+            "The 'compliance.txt' capability focuses on industry-standard compliance frameworks (e.g., GDPR, ISO 27001, SOC 2) related to data protection and regulatory compliance, which do not directly cover administrative conflict of interest disclosure requirements.",
+            "The 'access_control.txt' capability is entirely irrelevant to this administrative requirement."
+          ],
+          "grounding_summary": "The evidence demonstrates a foundational governance framework with policies, standards, and controls aimed at accountability and transparency, which could underpin a conflict of interest policy. However, there is no direct mention of conflict of interest disclosure or the required written submission process."
+        },
+        "coverage": {
+          "max_score": 0.511995,
+          "weighted_score": 0.507698,
+          "top_scores": [
+            0.511995,
+            0.507867,
+            0.496703
+          ],
+          "score_gap": 0.004128,
+          "score_variance": 4.2e-05,
+          "threshold": 0.75,
+          "flag": "LOW_COVERAGE",
+          "confidence": "LOW"
+        }
+      }
+    },
+    {
+      "block_id": "2.2.3-2",
+      "section_number": "2.2.3",
+      "heading": "This NRFP shall be governed by the laws of the Province of Alberta and the laws of Canada",
+      "text": "The courts of the Province of Alberta shall have exclusive jurisdiction over this\nNRFP.",
+      "is_requirement": true,
+      "keywords": [
+        "shall"
+      ],
+      "classification": {
+        "category": "Administrative",
+        "complexity": 1
+      },
+      "timing": {
+        "classification_seconds": 4.3469,
+        "retrieval_seconds": 0.8383,
+        "rerank_seconds": 10.5031,
+        "generation_seconds": 15.9181,
+        "total_seconds": 31.6064,
+        "matching_loop_seconds": 27.2597
+      },
+      "retrieval_candidates": [
+        {
+          "id": "governance.txt",
+          "topic": "governance",
+          "text": "We establish strong governance frameworks including policies, standards, and controls to ensure accountability, transparency, and compliance across operations.",
+          "semantic_score": 0.439488,
+          "keyword_score": 0.0,
+          "score": 0.503821
+        },
+        {
+          "id": "data_security.txt",
+          "topic": "data_security",
+          "text": "We implement enterprise-grade data security including encryption at rest (AES-256) and in transit (TLS 1.2+). Role-based access control ensures least privilege access.",
+          "semantic_score": 0.410582,
+          "keyword_score": 0.0,
+          "score": 0.493704
+        },
+        {
+          "id": "access_control.txt",
+          "topic": "access_control",
+          "text": "We implement fine-grained access control using role-based and attribute-based mechanisms. User permissions are managed centrally to ensure security and compliance.",
+          "semantic_score": 0.401659,
+          "keyword_score": 0.0,
+          "score": 0.490581
+        },
+        {
+          "id": "onboarding.txt",
+          "topic": "onboarding",
+          "text": "We follow a structured onboarding process including requirement workshops, stakeholder alignment, environment setup, and initial deployment. Dedicated onboarding support ensures smooth transition and faster time-to-value.",
+          "semantic_score": 0.353972,
+          "keyword_score": 0.045455,
+          "score": 0.487527
+        },
+        {
+          "id": "compliance.txt",
+          "topic": "compliance",
+          "text": "We adhere to industry-standard compliance frameworks such as GDPR, ISO 27001, and SOC 2. Regular audits and controls ensure regulatory compliance and data protection.",
+          "semantic_score": 0.381933,
+          "keyword_score": 0.0,
+          "score": 0.483677
+        }
+      ],
+      "retrieved_capabilities": [
+        {
+          "id": "compliance.txt",
+          "topic": "compliance",
+          "text": "We adhere to industry-standard compliance frameworks such as GDPR, ISO 27001, and SOC 2. Regular audits and controls ensure regulatory compliance and data protection.",
+          "semantic_score": 0.381933,
+          "keyword_score": 0.0,
+          "score": 0.483677
+        },
+        {
+          "id": "governance.txt",
+          "topic": "governance",
+          "text": "We establish strong governance frameworks including policies, standards, and controls to ensure accountability, transparency, and compliance across operations.",
+          "semantic_score": 0.439488,
+          "keyword_score": 0.0,
+          "score": 0.503821
+        },
+        {
+          "id": "access_control.txt",
+          "topic": "access_control",
+          "text": "We implement fine-grained access control using role-based and attribute-based mechanisms. User permissions are managed centrally to ensure security and compliance.",
+          "semantic_score": 0.401659,
+          "keyword_score": 0.0,
+          "score": 0.490581
+        }
+      ],
+      "reranking": {
+        "selected_ids": [
+          "compliance.txt",
+          "governance.txt",
+          "access_control.txt"
+        ],
+        "reasoning": "The requirement focuses on legal governance and exclusive jurisdiction by Alberta/Canadian law. 'compliance.txt' directly addresses 'regulatory compliance' which is central to this. 'governance.txt' describes establishing 'governance frameworks' and ensuring 'compliance across operations', providing the structural basis for legal adherence. 'access_control.txt' is a weaker third choice, but it mentions ensuring 'security and compliance' (albeit likely security-related compliance) making it marginally more relevant than the remaining capabilities which have no direct connection to legal governance or jurisdiction."
+      },
+      "coverage": {
+        "max_score": 0.503821,
+        "weighted_score": 0.498138,
+        "top_scores": [
+          0.503821,
+          0.493704,
+          0.490581
+        ],
+        "score_gap": 0.010117,
+        "score_variance": 3.2e-05,
+        "threshold": 0.75,
+        "flag": "LOW_COVERAGE",
+        "confidence": "LOW"
+      },
+      "generated_response": {
+        "response": "Our established governance framework, including internal policies, standards, and controls, ensures rigorous operational compliance, accountability, and disciplined delivery administration. Our documentation processes detail adherence to established industry compliance frameworks (e.g., ISO 27001, SOC 2, GDPR), complemented by comprehensive communication flows for risk and issue management. While these internal structures provide a foundational approach to managing contractual obligations, our current capabilities do not explicitly address the specific legal requirement for the exclusive jurisdiction of the Province of Alberta's courts over this NRFP, nor do they detail the application of Alberta law as the governing legal framework for external agreements. Our information pertains primarily to internal operational compliance rather than the selection of forum or governing law for external instruments.",
+        "key_capabilities": [
+          "governance",
+          "compliance"
+        ],
+        "fit": "Low",
+        "gap": "Lack of specific evidence detailing exclusive jurisdiction of Alberta courts or application of Alberta law for external agreements.",
+        "analysis": {
+          "fit": "Low",
+          "matched_capabilities": [
+            "governance.txt",
+            "compliance.txt"
+          ],
+          "strengths": [],
+          "gaps": [
+            "There is no direct evidence addressing the specific legal jurisdiction of the Province of Alberta's courts.",
+            "The capabilities do not mention the application of the laws of the Province of Alberta or the laws of Canada as the governing law for any agreement or NRFP.",
+            "The retrieved information focuses on internal operational compliance frameworks (e.g., GDPR, ISO 27001, SOC 2) and internal governance structures (policies, standards, controls), rather than the legal framework governing external agreements or the choice of law and forum."
+          ],
+          "grounding_summary": "The provided capabilities describe adherence to industry-standard compliance frameworks and the establishment of internal governance policies and controls for operational compliance and accountability. However, they lack any specific information regarding legal jurisdiction, the governing law for contracts, or the exclusive jurisdiction of the courts of the Province of Alberta for an NRFP."
+        },
+        "coverage": {
+          "max_score": 0.503821,
+          "weighted_score": 0.498138,
+          "top_scores": [
+            0.503821,
+            0.493704,
+            0.490581
+          ],
+          "score_gap": 0.010117,
+          "score_variance": 3.2e-05,
+          "threshold": 0.75,
+          "flag": "LOW_COVERAGE",
+          "confidence": "LOW"
+        }
+      }
+    }
+  ]
+}

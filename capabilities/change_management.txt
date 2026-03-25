@@ -1,0 +1,1 @@
+We follow structured change management processes including impact analysis, approval workflows, and rollback strategies to ensure controlled and risk-free deployments.

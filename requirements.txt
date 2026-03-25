@@ -1,0 +1,9 @@
+google-cloud-documentai>=2.30.0
+google-cloud-storage>=2.16.0
+google-cloud-aiplatform>=1.142.0
+google-generativeai>=0.8.6
+PyPDF2>=3.0.0
+python-docx>=1.1.2
+requests>=2.31.0
+streamlit>=1.44.0
+tqdm>=4.66.0
