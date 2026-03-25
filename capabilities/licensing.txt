@@ -1,1 +1,48 @@
-We provide flexible licensing models tailored to business needs, including per-user, per-instance, and enterprise licensing options with clear terms and conditions.
+LICENSING — POLICIES, REQUIREMENTS & CAPABILITIES
+==================================================
+
+OVERVIEW
+We provide transparent, flexible licensing structures across all proprietary tools, frameworks, and accelerators contributed to client engagements. Our licensing approach is designed to eliminate ambiguity, support long-term client autonomy, and ensure full compliance with third-party software obligations. All licensing terms are clearly documented in the Statement of Work, Master Services Agreement, and/or applicable Schedule, and reviewed by our legal team prior to engagement commencement.
+
+TYPES OF DELIVERABLES & LICENSING TREATMENT
+
+  Bespoke Client Deliverables (Custom-Built Work Product):
+  All software, code, configurations, documentation, data models, and other work product developed specifically for a client engagement — and paid for in full by the client — is assigned to the client upon full payment, unless otherwise agreed. Clients receive full ownership of the intellectual property (IP), including source code, with no ongoing licence fee. Transition documentation and knowledge transfer are provided to ensure the client can maintain and extend the solution independently.
+
+  Proprietary Accelerators & Frameworks:
+  We contribute proprietary accelerators, libraries, templates, and tooling to expedite delivery. These assets remain our IP and are licensed to the client under a perpetual, royalty-free, non-exclusive licence for use within the solution delivered. Clients may use, modify, and maintain these components within the agreed engagement scope. Sub-licensing to third parties is not permitted without written consent.
+
+  Open-Source Components:
+  All open-source software (OSS) incorporated into deliverables is inventoried via automated Software Composition Analysis (SCA) tooling (Snyk, OWASP Dependency-Check, Black Duck). A Software Bill of Materials (SBOM) in CycloneDX or SPDX format is provided as a project deliverable. OSS components are selected to avoid licence obligations incompatible with client commercial use (e.g. copyleft licences such as GPL are assessed for applicability; permissive licences — MIT, Apache 2.0, BSD — are preferred). Clients receive the SBOM and all relevant licence notices.
+
+  Third-Party Commercial Software:
+  Where the solution incorporates third-party commercial software (e.g. platform licences for Snowflake, Databricks, MuleSoft, ServiceNow, Salesforce), licensing options include:
+  - Pass-through: Client procures the licence directly with the vendor; we provide advisory support on sizing and commercial negotiation
+  - Resold / Managed: We procure and manage the licence on the client's behalf (where we hold the relevant reseller/partner status), typically resulting in more favourable commercial terms through partner discount tiers and consolidated billing
+  - Embedded: Where the technology is integral to a managed service, the licence cost is included in the managed service fee with transparent unit cost disclosure
+
+CLOUD LICENSING & COST OPTIMISATION
+For cloud infrastructure, we provide licence management advisory as part of our FinOps practice:
+- Azure Hybrid Benefit and Reserved Instance / Savings Plan optimisation
+- AWS Reserved Instances, Savings Plans, and Committed Use Discounts (GCP)
+- Microsoft 365 / Azure AD licence right-sizing
+- Bring Your Own Licence (BYOL) assessment for eligible workloads
+- Licence compliance reviews to identify over-provisioned or unused licences
+
+PARTNER PROGRAMME STATUS
+We hold advanced partner or premier status with major technology vendors, enabling access to partner pricing, co-funding programmes, and technical resources:
+- Google Cloud: Premier Partner
+- Microsoft: Solutions Partner (multiple designations)
+- AWS: Advanced Tier Services Partner / Select Partner
+- Salesforce: Consulting Partner
+- ServiceNow: Partner
+- Snowflake: Select / Premier Partner
+- Databricks: Partner
+
+Partner discounts and incentives are applied to client commercial proposals where eligible, with discount pass-through disclosed transparently.
+
+COMPLIANCE & AUDIT SUPPORT
+We maintain licence compliance records for all third-party software used in delivery and managed service operations. Licence audit support is provided to clients in the event of a vendor licence audit. Software asset management (SAM) tooling is available as a managed service for clients seeking continuous licence compliance monitoring.
+
+CONTRACT TERMS
+Licence terms are governed by the applicable agreement (MSA/SoW). Clients receive perpetual rights to use deliverables in production. Source code escrow arrangements are available for mission-critical proprietary components at client request. All IP ownership and licence terms are reviewed with client legal counsel as part of contract negotiation.

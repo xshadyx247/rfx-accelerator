@@ -1,1 +1,50 @@
-We provide customizable dashboards and reports with real-time insights. Users can generate scheduled and ad-hoc reports to support data-driven decision-making.
+REPORTING — POLICIES, REQUIREMENTS & CAPABILITIES
+==================================================
+
+OVERVIEW
+We believe that transparent, timely, and actionable reporting is fundamental to effective client partnerships. Our reporting framework provides clients with visibility into delivery progress, operational performance, financial spend, security posture, and business outcomes — enabling informed decision-making at every level of the organisation. All reporting is tailored to the audience: operational detail for technical teams, executive summaries for leadership, and business KPIs for programme sponsors.
+
+REPORTING TYPES & CADENCE
+
+  Operational / Delivery Reporting:
+  - Daily stand-up outputs / blockers log (shared in collaboration channels: Teams, Slack, Confluence)
+  - Weekly status report: progress against sprint/milestone plan, RAG status, risks and issues, decisions required, key activities for the following week
+  - Sprint review outputs: completed vs committed work, velocity, defect metrics, demo artefacts
+  - Monthly programme report: milestone progress, budget burn, risk register update, dependency status, change control log
+
+  Managed Service Reporting:
+  - Real-time dashboards: system health, active alerts, SLA compliance indicators (accessible 24/7 via portal)
+  - Monthly service report: SLA performance vs targets, incident summary by priority/category/trend, change activity, capacity utilisation, problem management update, upcoming activity
+  - Quarterly business review (QBR): strategic performance review, technology roadmap alignment, commercial review, continuous improvement initiatives, NPS/CSAT results
+
+  Financial Reporting:
+  - Monthly budget burn report: actuals vs budget, forecast to completion, variance analysis, purchase order/invoice status
+  - Cloud cost report: service-level cost breakdown, month-on-month trends, rightsizing recommendations, Reserved Instance/Savings Plan utilisation
+  - Annual TCO review: full cost of ownership analysis vs baseline
+
+  Security & Compliance Reporting:
+  - Monthly security posture report: vulnerability scan results by severity, patch compliance rate, security incident summary, open audit actions
+  - Quarterly compliance dashboard: certification status, control testing results, risk register update, DPA register
+  - Annual penetration test report summary and remediation tracker
+
+  Business Outcomes Reporting (for transformation programmes):
+  - Benefits realisation tracker: agreed business outcomes, baseline KPIs, current performance, target, and trajectory
+  - OKR / KPI dashboards aligned to programme business case
+
+DASHBOARD & SELF-SERVICE ANALYTICS
+Client-facing dashboards are built on leading BI and observability platforms tailored to the client's existing tooling investments:
+- Business intelligence: Microsoft Power BI, Looker, Tableau, Qlik
+- Operational / infrastructure: Datadog, Grafana, Azure Monitor Workbooks, CloudWatch Dashboards
+- ITSM reporting: ServiceNow Performance Analytics, Jira Dashboards
+- Programme management: Jira / Azure DevOps Reporting, Smartsheet Dashboards
+
+Dashboards are role-access-controlled, always-on, and designed for self-service — reducing dependence on manual report generation. Report templates, custom metrics, and scheduled distribution are all configurable per client requirements.
+
+DATA QUALITY IN REPORTING
+All reports are produced from authoritative data sources integrated directly with operational systems (ITSM, monitoring, finance, version control). Where manual inputs are required, data owners are accountable for accuracy and timeliness. Reports include a data freshness indicator and known data quality caveats.
+
+REPORT GOVERNANCE
+A Reporting Schedule is agreed at project/service commencement, specifying: report name, audience, frequency, distribution method, and owner. All reports are version-controlled and archived. Clients may request additional ad-hoc reports at any time with a standard turnaround of 3 business days for custom report production.
+
+CUSTOMISATION
+Reporting formats, KPIs, and distribution lists are fully customisable. Clients with established reporting standards (e.g. portfolio reporting formats, executive dashboard templates) can provide templates that we populate and maintain.

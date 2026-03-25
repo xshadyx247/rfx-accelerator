@@ -1,1 +1,59 @@
-We provide 24/7 support through multiple channels including email, chat, and phone. Our support team ensures timely resolution of issues with defined SLAs and escalation mechanisms.
+SUPPORT — POLICIES, REQUIREMENTS & CAPABILITIES
+================================================
+
+OVERVIEW
+Our support model is designed to provide clients with responsive, knowledgeable, and consistent assistance — whether resolving a production incident, answering a usage query, or advising on an enhancement. Support is delivered by experienced engineers who understand the client's environment and business context, not by a generic service desk reading from a script. We offer flexible support tiers matched to the criticality of the service and the client's operational requirements.
+
+SUPPORT CHANNELS
+Support is accessible through multiple channels to accommodate different urgency levels and user preferences:
+- 24×7 Incident Hotline (P1/P2): Dedicated phone line staffed around the clock for critical and high-priority incidents
+- ITSM Portal: Self-service ticket submission, status tracking, knowledge base access, and change request submission (ServiceNow / Jira Service Management / client-integrated portal)
+- Email: Support@ alias routed to the appropriate support queue with guaranteed response SLAs
+- Live Chat / Collaboration Tools: Microsoft Teams or Slack shared workspace for near-real-time communication on active issues (available on Gold/Platinum tiers)
+- On-Site / Video Support: Available for major incidents, hypercare periods, and critical change events
+
+SUPPORT TIERS & COVERAGE
+
+  L1 — Service Desk:
+  First point of contact for all inbound requests. Handles password resets, access requests, known-issue resolutions from the knowledge base, and ticket triage. Resolves approximately 60–70% of tickets at first contact. 24×7 coverage on Platinum/Gold; business hours on Silver.
+
+  L2 — Application & Infrastructure Support:
+  Handles tickets escalated from L1 and those requiring technical investigation. Engineers at this tier hold platform certifications relevant to the client's technology stack and have deep familiarity with the specific client environment. Responsible for incident investigation, diagnostics, standard change execution, and workaround implementation.
+
+  L3 — Engineering / SME Support:
+  Subject matter experts including solution architects, senior engineers, and data specialists. Engaged for complex problem resolution, bug fixes requiring code changes, performance investigations, and architectural advisory. Also responsible for root cause analysis on repeat or complex incidents.
+
+  L4 — Vendor Escalation Management:
+  Where resolution requires vendor involvement (Microsoft, AWS, Google Cloud, Oracle, SAP, Salesforce, etc.), our support team manages the vendor engagement on the client's behalf — leveraging our partner-tier support agreements for accelerated response — and owns communication back to the client.
+
+SUPPORT PROCESS
+1. Ticket receipt via any supported channel; automatic acknowledgement sent
+2. Priority classification based on business impact and urgency assessment
+3. Assignment to appropriate support tier based on ticket type and priority
+4. Diagnosis and resolution or escalation to higher tier
+5. Client communication at defined update frequencies per priority
+6. Resolution, workaround applied, or problem record raised for permanent fix
+7. Ticket closure with resolution summary; client confirmation requested
+8. Satisfaction survey issued for P1/P2 tickets
+
+ON-CALL & OUT-OF-HOURS SUPPORT
+On-call rotas are maintained for all Gold and Platinum service tiers, covering 24×7×365. On-call engineers are paged via PagerDuty / OpsGenie with defined escalation paths if not acknowledged within SLA. On-call schedules are shared with clients and updated in the ITSM system. All on-call engineers have access to current runbooks and environment documentation.
+
+KNOWLEDGE MANAGEMENT
+We maintain a continuously updated knowledge base covering:
+- Known issues and resolution guides
+- Operational runbooks for all managed services
+- FAQ articles generated from resolved ticket patterns
+- Release notes and change communications
+
+Knowledge base articles are reviewed quarterly for accuracy. Ticket resolution trends are analysed to identify opportunities for knowledge base expansion and L1 resolution rate improvement.
+
+HYPERCARE SUPPORT
+Following every major go-live, a Hypercare support period is provided (typically 2–4 weeks, scaled to programme complexity). During hypercare, the delivery team remains available at elevated capacity, P1/P2 tickets are handled with accelerated response, and daily health check calls are conducted with the client operations team. Hypercare formally concludes with a transition review and client sign-off.
+
+CUSTOMER SATISFACTION
+Support quality is measured through:
+- Post-ticket CSAT surveys (target ≥ 4.2/5.0)
+- Net Promoter Score (NPS) collected quarterly (target ≥ 45)
+- First Contact Resolution (FCR) rate (target ≥ 65% for L1-handled tickets)
+- SLA compliance rates reported monthly and reviewed in quarterly business reviews

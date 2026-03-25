@@ -1,1 +1,49 @@
-We offer flexible pricing models including subscription-based, usage-based, and fixed-cost options. Pricing is transparent and aligned with business requirements, ensuring cost efficiency and scalability.
+PRICING MODEL — POLICIES, REQUIREMENTS & CAPABILITIES
+======================================================
+
+OVERVIEW
+We offer flexible, transparent commercial models designed to align cost with value delivered, accommodate varying levels of client risk appetite, and scale with business needs. Our pricing approach is always fully disclosed — with no hidden fees, undisclosed sub-contractor mark-ups, or opaque licence bundling. Commercial proposals are accompanied by a detailed cost breakdown and assumptions schedule to enable informed client decision-making and apples-to-apples comparison.
+
+COMMERCIAL MODELS
+
+  Time & Materials (T&M):
+  Clients are billed for actual effort consumed at agreed day rates, with defined role profiles and rate cards. Appropriate for engagements where scope is exploratory, subject to change, or where client wishes to retain maximum flexibility. T&M engagements are governed by weekly timesheets, monthly invoicing, and a defined budget ceiling with burn-rate reporting to prevent overrun surprise.
+
+  Fixed Price:
+  A defined deliverable set is contracted at a fixed commercial commitment. Appropriate for well-scoped phases, discrete deliverables, or clients requiring budget certainty. Fixed price proposals are built on detailed bottom-up estimates with stated assumptions. Scope change is managed via a formal Change Request process with agreed impact assessment on price and timeline.
+
+  Managed Service / Subscription:
+  Recurring monthly fee for ongoing managed services (cloud operations, application support, platform management). Fee structure based on service scope, SLA tier, supported workload volumes, and team size. Subject to annual review with defined mechanisms for volume-based adjustments. Includes a defined Service Credit regime for SLA breaches.
+
+  Outcome / Value-Based:
+  For eligible engagements, we offer outcome-linked commercial structures where a portion of remuneration is tied to the achievement of agreed business outcomes (e.g. cost reduction, revenue uplift, user adoption targets). This model demonstrates our confidence in delivery and aligns our commercial incentives with client value realisation. Structured as a combination of a base retainer and a success fee.
+
+  Hybrid Models:
+  Combinations of the above — for example, a fixed-price implementation phase followed by a T&M hypercare period transitioning into a monthly managed service subscription.
+
+RATE CARD STRUCTURE
+Standard rate card tiers (indicative, confirmed in commercial proposals):
+- Principal Consultant / Chief Architect
+- Senior Consultant / Solution Architect
+- Consultant / Senior Engineer
+- Analyst / Engineer
+- Specialist roles (Data Scientist, ML Engineer, Security Architect, etc.) — priced per profile
+
+Onshore, nearshore, and offshore blended rate options are available and clearly distinguished in proposals. Rate cards are valid for 12 months from proposal date, with annual CPI-linked adjustment mechanisms defined in MSA terms.
+
+CLOUD COST MANAGEMENT (FINOPS)
+Where we manage cloud infrastructure on the client's behalf, cloud consumption costs are passed through at actuals (no mark-up) unless a managed billing arrangement is agreed. We provide:
+- Monthly cloud cost reports with service-level breakdown
+- Rightsizing and Reserved Instance / Savings Plan recommendations
+- FinOps maturity assessments and optimisation roadmaps
+- Cloud cost anomaly alerting to prevent unplanned spend spikes
+- Commitment to cloud cost reduction targets (typically 20–35% optimisation identified on legacy estate assessments)
+
+TOTAL COST OF OWNERSHIP (TCO)
+Commercial proposals include a TCO analysis comparing the proposed solution against the client's current-state cost baseline, covering: infrastructure, licences, support, and operational headcount. TCO models extend over a 3–5 year horizon to provide a clear picture of long-term economic value.
+
+PAYMENT TERMS
+Standard payment terms: 30 days net from invoice date. Milestone-based payment schedules available for fixed-price engagements. Volume discounts apply for multi-year MSA commitments and multi-workload managed service portfolios. Early payment discount available on request.
+
+TRANSPARENCY & GOVERNANCE
+All commercial matters are governed by the Master Services Agreement (MSA) and applicable Statement of Work (SoW). Any material change to commercial scope is subject to a formal Change Request with written client approval before cost is incurred. Budget burn-rate reporting is provided monthly as standard.

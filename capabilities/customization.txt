@@ -1,1 +1,38 @@
-Our solution supports extensive customization to meet specific business requirements. Configurations, workflows, and UI elements can be tailored without impacting core functionality.
+CUSTOMISATION — POLICIES, REQUIREMENTS & CAPABILITIES
+======================================================
+
+OVERVIEW
+We provide deep customisation capabilities across the full solution stack — from user interfaces and business logic through to data models and integration layers — enabling clients to shape solutions to their unique operational, regulatory, and brand requirements. Customisation is implemented without compromising solution maintainability, upgrade pathways, or platform stability, using defined extension points and configuration-first approaches that separate client-specific logic from core platform components.
+
+CUSTOMISATION APPROACH
+We distinguish between three levels of adaptation, each with its own governance and delivery approach:
+
+  Configuration (Low Risk, Short Lead Time):
+  Adjusting system behaviour through supported settings, toggles, and parameters — without modifying source code. This includes workflow configurations, field definitions, access role mappings, notification templates, dashboards, and localisation settings. Configuration changes are tracked in version control and can be promoted through environments using automated pipeline tooling.
+
+  Extension (Controlled, Standards-Based):
+  Adding new functionality using platform-defined extension points — APIs, webhooks, plugin frameworks, event hooks, and serverless functions — without modifying core platform code. Extensions are developed following our extension standards (code review, test coverage requirements, documentation) and are isolated from core upgrades.
+
+  Custom Development (Governed Process):
+  Bespoke development to meet requirements not addressable through configuration or extension. Governed by full SDLC controls: requirements traceability, architecture review, code review, security scanning, automated test coverage, and change management approval. Custom code is clearly tagged in the codebase to simplify upgrade impact assessment.
+
+AREAS OF CUSTOMISATION DELIVERED
+- Business Process & Workflow: Custom workflow engines, approval chains, rule engines (Drools, Camunda), and process orchestration
+- User Interface: Branded UI components, custom dashboards (Looker, Power BI Embedded, Grafana), accessibility enhancements, and white-labelled portals
+- Data Model: Custom entities, attributes, and relationships in line with client data architecture and taxonomy requirements
+- Integration: Custom connectors, transformation logic, and data mapping to proprietary or legacy systems
+- Reporting & Analytics: Bespoke reports, KPI frameworks, and AI/ML-driven insights tailored to client business metrics
+- Notifications & Communications: Custom alert logic, templated communications, and omni-channel delivery (email, SMS, push, Teams/Slack)
+- Security & Access Control: Custom role hierarchies, attribute-based access rules, and data masking/tokenisation policies
+
+LOW-CODE / NO-CODE CUSTOMISATION
+For business user-driven customisation, we implement and configure low-code platforms (Microsoft Power Platform, Appian, Salesforce Flow, OutSystems, Mendix) that enable authorised business users to create and modify workflows, forms, and automations within governed guardrails — reducing IT backlog while maintaining control.
+
+UPGRADE COMPATIBILITY
+Customisations are documented against platform version compatibility matrices. Prior to any platform upgrade, a customisation impact assessment is performed to identify breaking changes. Custom extensions are regression-tested in a lower environment before production upgrade. Our target is zero rework on configuration-layer customisations across minor platform releases.
+
+DOCUMENTATION & HANDOVER
+All customisations are fully documented: functional specifications, technical design documents, configuration guides, and runbooks. Source code is maintained in the client's (or project's) version control repository with clear ownership and contribution guidelines. At handover, a customisation register is provided listing all modifications, their business rationale, extension point used, and upgrade risk classification.
+
+INTELLECTUAL PROPERTY
+Bespoke code and configuration developed for a client engagement is owned by the client unless otherwise specified in the contract. Pre-existing frameworks, accelerators, and proprietary tooling contributed by our organisation are licensed to the client for use within the engagement scope under agreed terms.

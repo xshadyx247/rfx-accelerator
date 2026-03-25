@@ -1,1 +1,37 @@
-We ensure high availability through redundant infrastructure, load balancing, and failover mechanisms. Services remain accessible with minimal downtime.
+AVAILABILITY — POLICIES, REQUIREMENTS & CAPABILITIES
+=====================================================
+
+OVERVIEW
+We engineer availability into every solution from initial architecture design, ensuring systems meet or exceed agreed service level targets. Our availability posture is underpinned by redundant infrastructure, automated failover, continuous health monitoring, and disciplined capacity management — across cloud, hybrid, and multi-cloud environments.
+
+AVAILABILITY TARGETS & SLA COMMITMENTS
+Standard availability tiers offered across managed service engagements:
+- Tier 1 (Mission Critical): 99.99% uptime (~52 minutes downtime per year)
+- Tier 2 (Business Critical): 99.95% uptime (~4.4 hours downtime per year)
+- Tier 3 (Standard): 99.9% uptime (~8.7 hours downtime per year)
+- Tier 4 (Development/Non-Production): 99.5% uptime
+
+Availability SLAs are measured on a rolling monthly basis, excluding pre-agreed maintenance windows. Calculation methodology, exclusion criteria, and measurement tooling are documented and agreed with clients at engagement outset.
+
+ARCHITECTURAL PRINCIPLES FOR HIGH AVAILABILITY
+- Active-Active and Active-Passive configurations designed based on RPO/RTO requirements
+- Multi-Availability Zone (Multi-AZ) deployment as standard on cloud platforms (AWS, Azure, GCP)
+- Multi-region active-active for mission-critical workloads with global traffic management (AWS Route 53, Azure Traffic Manager, Cloudflare)
+- Elimination of single points of failure (SPOFs) is a mandatory architecture review criterion
+- Stateless application tiers behind load balancers; state externalised to distributed cache (Redis/Memcached) or managed databases
+- Circuit breaker and bulkhead patterns implemented for microservices architectures to prevent cascading failures
+
+INFRASTRUCTURE REDUNDANCY
+Load balancing is implemented at network, application, and database tiers. Database high availability is provided via managed services with automated failover (Amazon RDS Multi-AZ, Azure SQL Managed Instance, Cloud SQL, or equivalent). Message queues and event streams (Kafka, SQS, Service Bus) are configured with replication across availability zones. CDN integration reduces origin load and improves availability for web-facing applications.
+
+MAINTENANCE WINDOWS
+Planned maintenance is scheduled during pre-agreed low-impact windows (typically nights and weekends) with a minimum of 5 business days' notice for standard maintenance and 48 hours for urgent security patching. Zero-downtime deployment techniques — blue-green deployments, canary releases, and rolling updates — are used to eliminate service interruption during software releases.
+
+HEALTH CHECKS & PROACTIVE MANAGEMENT
+Synthetic transaction monitoring runs continuously from multiple geographic probe locations, simulating real user journeys and alerting on degradation before users are impacted. Infrastructure health checks include deep dependency probing (database connectivity, external API availability, certificate expiry). Automated self-healing — instance replacement, auto-scaling, and container restart policies — reduces mean time to recovery (MTTR) without human intervention.
+
+CAPACITY MANAGEMENT
+Capacity planning reviews are conducted quarterly based on utilisation trends and business forecasts. Auto-scaling policies — triggered by CPU, memory, request latency, and queue depth metrics — ensure the platform scales out ahead of demand spikes. Scheduled scaling is available for predictable batch workloads and known business events (e.g. financial month-end, retail peak periods).
+
+REPORTING
+Monthly availability reports are produced showing actual uptime against SLA targets, downtime incident summaries, planned maintenance records, and trend analysis. Reports are accessible via a client-facing portal and automatically distributed to nominated stakeholders.

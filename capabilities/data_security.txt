@@ -1,1 +1,58 @@
-We implement enterprise-grade data security including encryption at rest (AES-256) and in transit (TLS 1.2+). Role-based access control ensures least privilege access.
+DATA SECURITY — POLICIES, REQUIREMENTS & CAPABILITIES
+======================================================
+
+OVERVIEW
+Data security is embedded across every phase of our engagement lifecycle — from architecture design through to decommissioning. Our data security programme protects client data against unauthorised access, exfiltration, corruption, and loss, leveraging enterprise-grade technical controls, strict operational procedures, and continuous assurance activities. We apply a data-centric security model where protections travel with the data, not just the perimeter.
+
+DATA CLASSIFICATION
+All data processed or stored in client environments is classified according to a defined taxonomy:
+- Public: Non-sensitive, freely shareable
+- Internal: General business use, limited external sharing
+- Confidential: Commercially sensitive, personal data categories
+- Restricted: Highly sensitive, regulated data (financial records, healthcare data, PII, credentials)
+- Secret: Highest sensitivity (cryptographic keys, legal privilege material)
+
+Classification drives encryption standards, access controls, retention rules, and handling procedures.
+
+ENCRYPTION
+  At Rest:
+  - AES-256 encryption for all data stores classified Confidential and above
+  - Database Transparent Data Encryption (TDE) enabled as default for managed database services
+  - Cloud-native encryption services used (AWS KMS, Azure Key Vault, Google Cloud KMS)
+  - Customer-Managed Keys (CMK) available for clients requiring key custody
+
+  In Transit:
+  - TLS 1.2 minimum; TLS 1.3 preferred for all data transmission
+  - Certificate management automated via Let's Encrypt, ACM, or client PKI; expiry monitoring enforced
+  - Mutual TLS (mTLS) for service-to-service communication in sensitive environments
+
+  Key Management:
+  - Cryptographic keys stored separately from the data they protect
+  - Key rotation policies: annual for data-at-rest keys; on-demand for suspected compromise
+  - Hardware Security Modules (HSMs) used for root key material in regulated environments
+
+DATA LOSS PREVENTION (DLP)
+DLP controls are implemented at endpoint, network, email, and cloud storage layers to detect and prevent unauthorised transfer or exposure of sensitive data. Policies cover: detection of PII, payment card data, credentials, and client-specific sensitive patterns. Cloud Access Security Broker (CASB) technology provides visibility and control over SaaS data flows where applicable.
+
+DATA RESIDENCY & SOVEREIGNTY
+Data residency requirements are captured at engagement scoping and enforced architecturally. Cloud region selection, replication policies, and backup storage locations are configured to comply with client and regulatory data localisation requirements. We provide data residency attestation documentation as a project deliverable.
+
+PERSONAL DATA HANDLING
+Processing of personal data is governed by a Data Processing Agreement (DPA) executed with each client. Data protection principles — lawful basis, purpose limitation, data minimisation, accuracy, storage limitation, and security — are operationalised through documented procedures. A Data Protection Officer (DPO) and dedicated Privacy team oversee compliance.
+
+VULNERABILITY & THREAT MANAGEMENT
+- Static Application Security Testing (SAST) and Dynamic Application Security Testing (DAST) integrated into CI/CD pipelines
+- Software Composition Analysis (SCA) for open-source dependency vulnerability detection
+- Infrastructure vulnerability scanning (Tenable, Qualys, Wiz) on all managed environments, with critical vulnerabilities remediated within 24 hours and high vulnerabilities within 7 days
+- Penetration testing conducted annually by CREST/CHECK-accredited third parties; remediation tracked to closure
+- Threat modelling (STRIDE / PASTA) performed during architecture design for high-risk systems
+
+SECURITY MONITORING
+All data access events for Restricted and Secret data are logged to a centralised SIEM with alerting on anomalous patterns (bulk downloads, access outside normal working hours, access from unusual locations). User and Entity Behaviour Analytics (UEBA) provides baseline deviation detection.
+
+CERTIFICATIONS & STANDARDS
+- ISO/IEC 27001:2022, ISO 27017, ISO 27018
+- SOC 2 Type II (Security and Confidentiality principles)
+- PCI DSS v4.0 (payment data environments)
+- NIST SP 800-53 (federal/regulated sector engagements)
+- OWASP Top 10 and OWASP ASVS (application security)

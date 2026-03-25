@@ -1,1 +1,36 @@
-We implement fine-grained access control using role-based and attribute-based mechanisms. User permissions are managed centrally to ensure security and compliance.
+ACCESS CONTROL — POLICIES, REQUIREMENTS & CAPABILITIES
+=======================================================
+
+OVERVIEW
+Our access control framework is built on the principle of least privilege and zero-trust architecture, ensuring every user, service account, and application is granted only the minimum permissions necessary to perform its function. This framework is enforced across all managed environments, client delivery platforms, and internal tooling.
+
+IDENTITY & ACCESS MANAGEMENT (IAM)
+We implement fine-grained access control through a combination of Role-Based Access Control (RBAC) and Attribute-Based Access Control (ABAC). Supported identity providers (IdP) include Azure Active Directory / Entra ID, Okta, Google Workspace, and on-premise LDAP/Active Directory, integrated via federated SSO using SAML 2.0 and OpenID Connect (OIDC). All privileged access is managed through a Privileged Access Management (PAM) solution with session recording and just-in-time (JIT) provisioning.
+
+ACCESS CONTROL POLICIES
+- Joiner-Mover-Leaver (JML) process: automated provisioning and de-provisioning tied to HR systems
+- Access reviews conducted quarterly for standard roles; monthly for privileged roles
+- Segregation of Duties (SoD) enforced to prevent conflicts of interest in critical workflows
+- Multi-Factor Authentication (MFA) mandatory for all user accounts; hardware tokens required for administrative and privileged accounts
+- Password policies aligned to NIST SP 800-63B: minimum 12-character complexity, no forced periodic rotation unless breach-detected, credential breach checking enabled
+- Service accounts are non-interactive, rotated every 90 days, and stored in a secrets management vault (HashiCorp Vault / AWS Secrets Manager / Azure Key Vault)
+
+CLOUD & INFRASTRUCTURE ACCESS
+Cloud environments are governed by cloud-native IAM policies (AWS IAM, Azure RBAC, GCP IAM) with guardrails enforced via Service Control Policies (SCPs) and organisation policy constraints. Infrastructure-as-Code (IaC) pipelines validate access policies pre-deployment using Checkov and OPA/Rego. No standing administrative access exists in production environments; all elevated access is time-bound and requires approval through automated workflows (ServiceNow / Jira Service Management integration available).
+
+APPLICATION-LEVEL ACCESS
+Applications delivered as part of digital transformation programmes incorporate OAuth 2.0 and OIDC for API-level access control. Permissions are scoped to individual API endpoints and data fields. Access tokens carry a maximum TTL of 1 hour; refresh tokens rotate on each use. API gateways enforce rate-limiting and IP allowlisting as additional access controls.
+
+AUDIT & COMPLIANCE
+All access events—successful authentication, failed attempts, privilege escalations, and account modifications—are logged to a centralised SIEM (Splunk / Microsoft Sentinel / Google Chronicle) with a minimum retention period of 12 months (24 months for regulated sectors). Logs are tamper-evident and exportable for client audit purposes. Access control configurations are subject to continuous compliance scanning against CIS Benchmarks and client-defined policy baselines.
+
+CERTIFICATIONS & STANDARDS ALIGNMENT
+- ISO/IEC 27001:2022 (Controls A.5 and A.8)
+- SOC 2 Type II (CC6: Logical and Physical Access Controls)
+- NIST Cybersecurity Framework 2.0 (PR.AA: Identity Management, Authentication and Access Control)
+- PCI DSS v4.0 (Requirements 7 & 8, where applicable)
+- UK Cyber Essentials Plus (public sector engagements)
+- HIPAA Security Rule (§164.312, for healthcare sector engagements)
+
+CLIENT-SPECIFIC REQUIREMENTS
+We support client-mandated access control standards and integrate with existing corporate identity platforms. Custom role hierarchies, data-residency-aware access policies, and cross-tenant B2B access models are available. Full documentation — including IAM role catalogues, access control architecture diagrams, SoD matrices, and quarterly access review reports — is provided as part of standard project governance artefacts.

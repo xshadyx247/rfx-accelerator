@@ -1,1 +1,66 @@
-We perform regular automated backups with secure storage and retention policies. Backup processes are tested periodically to ensure data recoverability.
+BACKUP — POLICIES, REQUIREMENTS & CAPABILITIES
+===============================================
+
+OVERVIEW
+Our backup policy ensures comprehensive protection of all client data, configurations, and system states across the full delivery and managed services lifecycle. Backup processes are automated, encrypted, monitored, and regularly validated through restoration testing — providing the foundation for data recovery in the event of accidental deletion, corruption, ransomware, or infrastructure failure.
+
+BACKUP SCOPE & COVERAGE
+Backup coverage encompasses all data classified as business-critical or above, including:
+- Relational and NoSQL databases (transactional data, metadata, configuration stores)
+- File shares, object storage buckets, and document repositories
+- Virtual machine images and container volumes
+- Infrastructure-as-Code (IaC) state files (Terraform state, Kubernetes etcd)
+- Application configuration and secrets (backed up separately to secure vaults)
+- Code repositories and CI/CD pipeline configurations (daily snapshots)
+
+BACKUP FREQUENCY & RETENTION
+Standard backup schedule across managed service tiers:
+
+  Continuous / Near-Continuous:
+  - Database transaction logs / WAL streaming (RPO ≤ 5 minutes for Tier 1)
+
+  Daily Full Backups:
+  - All production databases and file systems
+  - Retained for 30 days as standard; 90 days for regulated environments
+
+  Weekly Full Backups:
+  - Retained for 12 weeks
+
+  Monthly Full Backups:
+  - Retained for 12 months
+
+  Annual Snapshots:
+  - Retained for 7 years for data subject to regulatory retention obligations (financial, healthcare, legal)
+
+Retention schedules are configurable per client requirements and data classification tier.
+
+BACKUP STORAGE & SECURITY
+Backup data is stored in geographically separated locations — primary and at minimum one secondary region — to protect against regional infrastructure failures. Storage targets include cloud-native managed services (AWS S3 with S3 Glacier, Azure Blob Storage with Archive tier, Google Cloud Storage Nearline/Coldline) or client-specified storage platforms. All backup data is encrypted at rest using AES-256 and in transit using TLS 1.2+. Encryption keys are managed independently of backup data and rotated annually. Access to backup storage is restricted to authorised backup service accounts, with all access logged and auditable.
+
+BACKUP MONITORING & ALERTING
+All backup jobs are monitored for successful completion. Failed or incomplete backup jobs trigger automated alerts to the operations team within 15 minutes. A backup health dashboard provides real-time status across all backup schedules, with trend reporting highlighting any degradation in backup success rates or duration increases (which may indicate storage capacity or performance issues).
+
+RESTORATION TESTING
+Backup integrity is validated through scheduled restoration tests:
+- Full database restoration test: quarterly per environment
+- File-level restoration spot-check: monthly
+- Full environment restoration exercise (as part of disaster recovery testing): annually
+
+Restoration test results — including actual recovery time, data integrity verification, and any issues identified — are documented and shared with clients as part of governance reporting.
+
+RECOVERY OBJECTIVES
+Default Recovery Point Objective (RPO) and Recovery Time Objective (RTO) targets by tier:
+- Tier 1 (Mission Critical): RPO ≤ 15 minutes, RTO ≤ 1 hour
+- Tier 2 (Business Critical): RPO ≤ 1 hour, RTO ≤ 4 hours
+- Tier 3 (Standard): RPO ≤ 24 hours, RTO ≤ 8 hours
+
+Custom RPO/RTO commitments are negotiated and documented in the Statement of Work and Service Level Agreement.
+
+COMPLIANCE & AUDIT
+Backup policies and procedures are aligned with:
+- ISO/IEC 27001:2022 (Control A.8.13: Information backup)
+- SOC 2 Type II (Availability principle)
+- GDPR Article 32 (technical measures for data availability and resilience)
+- HIPAA §164.310(d) (Device and Media Controls, where applicable)
+
+Backup configuration documentation, job logs, and restoration test evidence are retained and available for client and regulatory audits.

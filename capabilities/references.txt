@@ -1,1 +1,54 @@
-We have successfully delivered similar solutions across industries. Client references and case studies can be provided upon request to demonstrate our expertise and track record.
+REFERENCES — POLICIES, REQUIREMENTS & CAPABILITIES
+===================================================
+
+OVERVIEW
+We have a strong and growing track record of delivering successful digital transformation programmes across industries and geographies. Our client references and case studies demonstrate depth of expertise, consistent delivery quality, and tangible business outcomes. References are provided in accordance with client confidentiality obligations, and named references are made available following due diligence processes or as part of formal procurement responses.
+
+REFERENCE PROVISION POLICY
+Client references are provided upon formal request as part of an RFP/RFI/RFQ process or during vendor due diligence. We maintain a curated reference library across delivery domains and sectors. Our process:
+- References are pre-qualified to match the buyer's sector, scale, and technology landscape
+- Client permission is obtained before any reference is provided or shared
+- Reference conversations are facilitated through our Client Success team, with agreed scope of discussion and time commitment
+- Written case studies and anonymised reference summaries are available without prior approval for general marketing use; named references require client consent
+
+REFERENCE SECTORS
+We have reference-able engagements across:
+- Financial Services (Retail Banking, Capital Markets, Insurance, Payments, FinTech)
+- Healthcare & Life Sciences (NHS, Private Healthcare, Pharma, Medtech)
+- Retail & Consumer Goods (eCommerce, Supply Chain, Omnichannel)
+- Manufacturing & Industrial (Smart Manufacturing, IoT, Digital Twin)
+- Telecommunications & Media
+- Energy & Utilities
+- Public Sector & Government (Local Authority, Central Government, Defence Adjacent)
+- Professional Services (Legal, Consulting, Real Estate)
+- Technology & SaaS (ISVs, Digital-Native Businesses)
+
+ILLUSTRATIVE CASE STUDIES
+
+  Cloud Migration & Modernisation:
+  A FTSE 100 financial services firm migrated over 200 applications from on-premise data centres to AWS and Azure over 18 months, achieving a 40% reduction in infrastructure TCO, a 60% improvement in deployment frequency, and full decommission of two legacy data centres ahead of schedule.
+
+  Data Platform & Analytics Transformation:
+  A global retail business consolidated 14 disparate data sources into a unified Snowflake data platform on GCP, enabling real-time inventory analytics, personalised customer recommendations, and a 30% improvement in forecast accuracy — delivered in 9 months.
+
+  AI & Machine Learning:
+  A UK NHS Trust deployed an AI-powered clinical decision support tool, integrating with existing EPR systems, reducing clinician documentation time by 35% and flagging early deterioration indicators for 12% of monitored patients.
+
+  ERP Transformation:
+  A manufacturing organisation successfully migrated from SAP ECC to SAP S/4HANA (Cloud edition), rationalising 60+ custom Z-programmes, integrating with IoT shop-floor systems, and completing the programme within a 14-month delivery window.
+
+  Application Modernisation:
+  A telecoms provider re-platformed a legacy monolithic billing system to a cloud-native microservices architecture on Azure, reducing release cycle time from 6 weeks to 2 days and cutting production incidents by 70%.
+
+  Managed Cloud Operations:
+  A global insurance group transitioned 35 applications to an AIOps-enabled managed cloud operations model, achieving 99.97% availability across the portfolio, a 50% reduction in incident resolution time, and a 25% year-on-year cloud cost reduction.
+
+REFERENCE QUALITY STANDARDS
+We apply rigorous quality standards to our reference programme:
+- Post-engagement client satisfaction surveys (CSAT / NPS) conducted on all projects exceeding 3 months' duration
+- Net Promoter Score (NPS) tracked at account level; target NPS ≥ 50
+- Formal lessons-learned and continuous improvement reviews conducted at project close
+- Reference clients are invited to participate in advisory boards, joint conference speaking, and co-authored thought leadership
+
+HOW TO REQUEST REFERENCES
+References may be requested through the Bid/Commercial team during a formal procurement process. We aim to provide suitable reference contact details within 5 business days of a reference request. For major strategic bids, site visits and in-person reference conversations can be arranged subject to client availability.

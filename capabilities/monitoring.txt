@@ -1,1 +1,72 @@
-We provide real-time monitoring of system performance, availability, and security. Alerts and dashboards ensure proactive issue detection and resolution.
+MONITORING — POLICIES, REQUIREMENTS & CAPABILITIES
+===================================================
+
+OVERVIEW
+Comprehensive observability is a non-negotiable requirement of every solution we design and operate. Our monitoring philosophy is rooted in the three pillars of observability — metrics, logs, and traces — supplemented by synthetic monitoring, real user monitoring (RUM), and AIOps-assisted anomaly detection. Monitoring is implemented from day one of production deployment and is a prerequisite for managed service acceptance.
+
+MONITORING STRATEGY & COVERAGE
+Monitoring coverage spans the full technology stack:
+
+  Infrastructure Layer:
+  - Compute: CPU, memory, disk I/O, network throughput, instance health, auto-scaling events
+  - Network: Latency, packet loss, DNS resolution time, VPN tunnel health, firewall rule hits
+  - Storage: Capacity utilisation, IOPS, read/write latency, backup job status
+  - Kubernetes / Containers: Pod health, restart counts, resource requests vs limits, node pressure conditions
+
+  Application Layer:
+  - Request rate, error rate, and latency (RED method) per service and endpoint
+  - Apdex scores and SLO adherence tracking
+  - Application log aggregation and structured log indexing
+  - Custom business metrics (e.g. transaction throughput, queue processing rates, conversion events)
+  - Dependency health: database query latency, external API call success rates, message queue depths
+
+  Security Monitoring:
+  - SIEM integration for security event correlation and alerting (Splunk, Microsoft Sentinel, Google Chronicle)
+  - Failed authentication attempts, privilege escalations, anomalous access patterns (UEBA)
+  - Vulnerability scan results and patch compliance posture
+  - Certificate expiry monitoring (alerts at 60, 30, and 7 days before expiry)
+
+  User Experience:
+  - Synthetic transaction monitoring from multiple global probe locations simulating real user journeys
+  - Real User Monitoring (RUM) capturing actual page load times, interaction latency, and error rates by user segment and geography
+  - Core Web Vitals tracking for web applications
+
+TOOLING PLATFORMS
+Monitoring tooling is selected to match the client's technology landscape and existing investments:
+- Datadog (full-stack observability, preferred for multi-cloud environments)
+- Dynatrace (AI-assisted monitoring, strong for enterprise Java/.NET workloads)
+- New Relic (full-stack, strong developer experience)
+- Prometheus + Grafana (open-source, Kubernetes-native environments)
+- AWS CloudWatch + X-Ray (AWS-native workloads)
+- Azure Monitor + Application Insights (Azure-native workloads)
+- Google Cloud Operations Suite (Stackdriver) (GCP-native workloads)
+- Elastic Stack / ELK (log management and SIEM)
+- Splunk (enterprise log management and SIEM)
+
+All platforms integrate with PagerDuty or OpsGenie for on-call alerting and escalation management.
+
+ALERTING STANDARDS
+Alerts are defined at implementation time based on agreed SLOs and operational thresholds. Alert design principles:
+- Alert on symptoms (user-impacting conditions) as well as causes
+- Tiered alert severity: P1 (immediate page), P2 (urgent), P3 (business hours), P4 (informational)
+- Alert fatigue prevention: alerts reviewed monthly; noise-ratio target <10% actionable rate maintained
+- Runbooks linked from every alert for consistent responder action
+- Automated alert routing based on service ownership in the CMDB
+
+SLO / SLA TRACKING
+Service Level Objectives (SLOs) are defined for every production service: availability, latency, error rate, and throughput. SLO burn rate alerting triggers proactive response before SLA breach occurs. SLO compliance is reported monthly with trend analysis and exception commentary.
+
+DASHBOARDS
+Role-appropriate dashboards are provided:
+- Executive dashboards: service health summary, SLA compliance, incident trends
+- Operations dashboards: real-time system health, active alerts, on-call assignments
+- Engineering dashboards: per-service performance, deployment frequency, error budgets
+- Business dashboards: transaction volumes, conversion rates, business KPIs
+
+All dashboards are accessible via web browser; mobile-responsive views available. Role-based access controls govern dashboard visibility.
+
+AIOPS & ANOMALY DETECTION
+On platforms supporting it (Datadog, Dynatrace, New Relic), AI-assisted anomaly detection provides baseline learning and alert on statistical deviations — catching issues not captured by static threshold alerts. Automated root cause analysis suggestions reduce mean time to diagnose (MTTD) for complex distributed system issues.
+
+REPORTING
+Monthly monitoring reports cover: SLA performance, top incident categories, MTTD/MTTR trends, alert volume and noise ratio, capacity utilisation trends, and security event summary. Reports are delivered via client portal and/or automated email distribution.

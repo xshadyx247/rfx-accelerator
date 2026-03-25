@@ -12,6 +12,13 @@ import uuid
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 
+# Load .env file automatically when running locally (no-op on Cloud Run)
+try:
+    from dotenv import load_dotenv
+    load_dotenv(override=False)  # override=False: real env vars always win
+except ImportError:
+    pass
+
 import google.auth
 import streamlit as st
 from google.auth.exceptions import DefaultCredentialsError
@@ -404,9 +411,12 @@ def save_uploaded_file(uploaded_file: Any) -> Path:
         return Path(temp_file.name)
 
 
+_UPLOAD_PREFIX = os.getenv("RFX_UPLOAD_PREFIX", "streamlit-uploads").strip("/")
+
+
 def upload_pdf_to_gcs(local_path: Path, *, project_id: str, bucket_name: str) -> str:
     client = storage.Client(project=project_id)
-    blob_name = f"streamlit-uploads/{uuid.uuid4().hex[:12]}_{local_path.name}"
+    blob_name = f"{_UPLOAD_PREFIX}/{uuid.uuid4().hex[:12]}_{local_path.name}"
     blob = client.bucket(bucket_name).blob(blob_name)
     blob.upload_from_filename(str(local_path))
     return f"gs://{bucket_name}/{blob_name}"

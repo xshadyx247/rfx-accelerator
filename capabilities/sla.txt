@@ -1,1 +1,65 @@
-We provide a 99.9% uptime SLA backed by proactive monitoring and alerting. Critical incidents are acknowledged within 1 hour and resolved within defined timelines. SLA performance is continuously tracked and reported to stakeholders.
+SERVICE LEVEL AGREEMENT (SLA) — POLICIES, REQUIREMENTS & CAPABILITIES
+======================================================================
+
+OVERVIEW
+Our Service Level Agreements define the minimum performance and quality commitments that we contractually guarantee across all managed service, cloud operations, and application support engagements. SLAs are not aspirational targets — they are binding commitments backed by financial service credits, rigorous monitoring, and continuous improvement obligations. All SLA parameters are agreed, documented, and baselined before service commencement.
+
+STANDARD SLA TIERS
+We offer four standard service tiers, customisable to specific workload requirements:
+
+  PLATINUM — Mission Critical (24×7×365):
+  - Availability: 99.99% per calendar month (~52 minutes maximum downtime per year)
+  - Incident Response (P1): Initial response ≤ 10 minutes; target resolution ≤ 2 hours
+  - Incident Response (P2): Initial response ≤ 20 minutes; target resolution ≤ 4 hours
+  - Change Deployment: Emergency changes within 2 hours; standard changes within 1 business day
+  - Monitoring: 24×7 proactive monitoring with AI-assisted anomaly detection
+  - Reporting: Real-time dashboard + weekly operational report + monthly SLA report
+
+  GOLD — Business Critical (24×7):
+  - Availability: 99.95% per calendar month (~3.6 hours maximum downtime per year)
+  - Incident Response (P1): Initial response ≤ 15 minutes; target resolution ≤ 4 hours
+  - Incident Response (P2): Initial response ≤ 30 minutes; target resolution ≤ 8 hours
+  - Monitoring: 24×7 proactive monitoring
+  - Reporting: Real-time dashboard + monthly SLA report
+
+  SILVER — Standard Business Hours (8×5):
+  - Availability: 99.9% per calendar month (~8.7 hours maximum downtime per year)
+  - Incident Response (P1): Initial response ≤ 30 minutes (business hours); ≤ 1 hour (out-of-hours)
+  - Incident Response (P2): Initial response ≤ 1 hour (business hours)
+  - Monitoring: Business hours active monitoring; automated out-of-hours alerting
+  - Reporting: Monthly SLA report
+
+  BRONZE — Development / Non-Production:
+  - Availability: 99.5% (target, not guaranteed)
+  - Incident Response (P1): Initial response ≤ 2 hours (business hours only)
+  - Best-efforts out-of-hours support by arrangement
+
+SLA MEASUREMENT METHODOLOGY
+- Availability is measured as: (Total Minutes in Month − Unplanned Downtime Minutes) / Total Minutes in Month × 100%
+- Measurement is based on synthetic monitoring from external probe locations, supplemented by internal health check data
+- Downtime is defined as the period from confirmed incident detection (or first external alert, whichever is earlier) to confirmed service restoration
+- Scheduled maintenance windows (with minimum 5 business days' notice) are excluded from availability calculations
+- SLA measurement methodology, tooling, and reporting are documented and agreed at service commencement; any disputes are resolved using the agreed evidence base
+
+SERVICE CREDITS
+SLA breaches trigger automatic service credits applied to the following month's invoice:
+
+  Availability Credits (Gold/Platinum):
+  - 99.90%–99.94%: 5% of monthly service fee
+  - 99.80%–99.89%: 10% of monthly service fee
+  - 99.50%–99.79%: 15% of monthly service fee
+  - Below 99.50%: 25% of monthly service fee
+
+  Response Time Credits:
+  - Failure to meet P1 initial response SLA: 2% of monthly fee per occurrence (capped at 10%)
+
+Service credits are the agreed remedy for SLA breaches and do not limit the client's rights under the broader contract for material, persistent service failure.
+
+SLA REVIEW & IMPROVEMENT
+SLA performance is reviewed monthly in the Service Review Meeting. Where SLA targets are not met, a root cause analysis and improvement action plan is produced within 5 business days. SLA targets are reviewed annually and may be adjusted based on demonstrated performance, technology changes, or evolving client requirements.
+
+BUSINESS CONTINUITY SLAs
+Disaster Recovery commitments — Recovery Time Objective (RTO) and Recovery Point Objective (RPO) — are defined per workload and documented in the DR schedule appended to the SLA. DR SLAs are validated through annual DR tests; test results are shared with clients as part of governance reporting.
+
+SLA EXCLUSIONS
+Standard exclusions include: force majeure events; client-caused outages (misconfiguration, unapproved changes); third-party dependency failures outside our control (where we cannot control remediation timelines); scheduled and emergency maintenance (with appropriate notice). All exclusions are fully documented in the SLA schedule.

@@ -1,1 +1,76 @@
-We follow a structured onboarding process including requirement workshops, stakeholder alignment, environment setup, and initial deployment. Dedicated onboarding support ensures smooth transition and faster time-to-value.
+ONBOARDING — POLICIES, REQUIREMENTS & CAPABILITIES
+===================================================
+
+OVERVIEW
+A structured, well-executed onboarding process is critical to realising time-to-value on any digital transformation engagement. Our onboarding methodology ensures that clients, delivery teams, and technical environments are aligned, prepared, and productive from day one. We treat onboarding not as a pre-project formality but as an active phase of the engagement with defined deliverables, acceptance criteria, and executive sponsorship.
+
+CLIENT ONBOARDING PROCESS
+Our standard client onboarding follows a structured four-week programme, scaled to engagement complexity:
+
+  Week 1 — Mobilisation & Alignment:
+  - Engagement kick-off meeting with all key stakeholders (client leadership, programme team, delivery team)
+  - Introduction of key delivery personnel; role and responsibility confirmation (RACI)
+  - Communication and escalation protocols agreed and documented
+  - Governance cadence established: steering, programme board, operational reviews
+  - Access to client systems and environments requested via formal access provisioning process
+  - Tooling access provisioned: ITSM, document management, collaboration tools, version control
+  - NDAs, security clearances, and background verification completed where required
+
+  Week 2 — Discovery & Environment Setup:
+  - Current-state technical discovery workshops with client architects and SMEs
+  - Requirement elaboration sessions with business stakeholders
+  - Project environments provisioned (development, test, staging, production landing zones)
+  - CI/CD pipelines established; code repository structure agreed
+  - Integration with client identity provider (SSO) configured for delivery team access
+  - Security baseline applied to all project environments per agreed standards
+
+  Week 3 — Baseline & Planning:
+  - Delivery backlog populated and prioritised with client Product Owner
+  - Architecture decision framework agreed; ARB process established
+  - Data classification and handling requirements confirmed
+  - Dependencies and external interfaces identified and logged
+  - Risk register seeded with initial delivery risks
+  - Project Initiation Document (PID) finalised and signed off
+
+  Week 4 — Ready for Delivery:
+  - Team norms, ways of working, and sprint ceremonies confirmed
+  - All environments validated as fit for purpose; access verified for all team members
+  - Definition of Ready and Definition of Done agreed
+  - Sprint 1 planning completed; first sprint commenced
+  - Onboarding completion sign-off obtained from client Programme Director
+
+TECHNICAL ONBOARDING (MANAGED SERVICES)
+For managed service commencements, onboarding covers:
+- Service scope confirmation and CMDB population with all in-scope configuration items
+- Monitoring and alerting configuration validated and confirmed fit-for-purpose
+- Incident and change management tooling configured; client contacts and escalation paths loaded
+- On-call rota established and communicated to client
+- Operational runbooks delivered for all in-scope services
+- Service Commencement Review (SCR) sign-off obtained before SLA clock starts
+
+STAKEHOLDER ENGAGEMENT PLAN
+An onboarding stakeholder map is produced identifying all client stakeholders (executive sponsors, business owners, technical owners, end users), their level of engagement, and communication preferences. Regular touchpoints are established for each group to manage expectations, gather feedback, and maintain engagement throughout the onboarding period.
+
+NEW TEAM MEMBER ONBOARDING (DELIVERY TEAM)
+All personnel joining an engagement complete a structured induction covering:
+- Client background, strategic objectives, and programme context
+- Security and data handling requirements specific to the engagement (including any additional clearance requirements)
+- Tooling access and configuration
+- Delivery processes, governance structure, and team norms
+- Introduction to key client contacts and counterparts
+
+Induction completion is tracked; access to production environments is gated on induction completion for security-sensitive engagements.
+
+ONBOARDING ACCELERATORS
+We bring pre-built onboarding accelerators to every engagement:
+- Cloud landing zone templates with security, networking, and governance pre-configured (AWS, Azure, GCP)
+- Project documentation templates (PID, RACI, Risk Register, Communication Plan)
+- Environment setup automation scripts reducing environment provisioning from days to hours
+- Onboarding checklist and sign-off tracker in collaborative tool (Confluence / SharePoint)
+
+SUCCESS METRICS
+Onboarding effectiveness is measured against:
+- Environment readiness by end of Week 2
+- Full team access provisioned by end of Week 1
+- Sprint 1 commenced by end of Week 4
+- Client satisfaction score ≥4/5 on onboarding experience survey

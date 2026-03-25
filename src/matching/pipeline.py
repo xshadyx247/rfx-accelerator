@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import time
 from pathlib import Path
 from typing import Any, Dict, List, Optional
@@ -53,19 +54,44 @@ def parse_args() -> argparse.Namespace:
         default=str(PROJECT_ROOT / "data" / "outputs" / "requirement_responses.md"),
         help="Final Markdown output path.",
     )
-    parser.add_argument("--project-id", default=None, help="Optional GCP project id override.")
-    parser.add_argument("--location", default=None, help="Optional Vertex AI location override.")
-    parser.add_argument("--gemini-model", "--model", dest="gemini_model", default=None, help="Optional Gemini model override.")
-    parser.add_argument("--embedding-model", default=None, help="Optional embedding model override.")
+    parser.add_argument(
+        "--project-id",
+        default=os.getenv("PROJECT_ID") or os.getenv("GOOGLE_CLOUD_PROJECT"),
+        help="GCP project id. Defaults to PROJECT_ID or GOOGLE_CLOUD_PROJECT env var.",
+    )
+    parser.add_argument(
+        "--location",
+        default=os.getenv("DOCUMENTAI_LOCATION", "asia-south1"),
+        help="Vertex AI location. Defaults to DOCUMENTAI_LOCATION or asia-south1.",
+    )
+    parser.add_argument(
+        "--gemini-model", "--model",
+        dest="gemini_model",
+        default=os.getenv("RFX_GEMINI_MODEL", "gemini-2.5-flash"),
+        help="Gemini model. Defaults to RFX_GEMINI_MODEL or gemini-2.5-flash.",
+    )
+    parser.add_argument(
+        "--embedding-model",
+        default=os.getenv("RFX_EMBEDDING_MODEL", "text-embedding-004"),
+        help="Embedding model. Defaults to RFX_EMBEDDING_MODEL or text-embedding-004.",
+    )
     parser.add_argument("--tone", default="Formal", help="Response tone: Formal, Technical, or Concise.")
     parser.add_argument(
         "--retrieval-backend",
         choices=["local", "vertex"],
-        default="local",
-        help="Choose local hybrid retrieval or Vertex Vector Search.",
+        default=os.getenv("RFX_RETRIEVAL_BACKEND", "local"),
+        help="Choose local hybrid retrieval or Vertex Vector Search. Defaults to RFX_RETRIEVAL_BACKEND or local.",
     )
-    parser.add_argument("--vertex-endpoint-id", default=None, help="Vertex Vector Search endpoint id.")
-    parser.add_argument("--vertex-deployed-index-id", default=None, help="Vertex deployed index id.")
+    parser.add_argument(
+        "--vertex-endpoint-id",
+        default=os.getenv("VERTEX_ENDPOINT_ID") or os.getenv("RFX_VERTEX_ENDPOINT_ID"),
+        help="Vertex Vector Search endpoint id. Defaults to VERTEX_ENDPOINT_ID env var.",
+    )
+    parser.add_argument(
+        "--vertex-deployed-index-id",
+        default=os.getenv("VERTEX_DEPLOYED_INDEX_ID") or os.getenv("RFX_VERTEX_DEPLOYED_INDEX_ID"),
+        help="Vertex deployed index id. Defaults to VERTEX_DEPLOYED_INDEX_ID env var.",
+    )
     parser.add_argument("--top-k", type=int, default=5, help="How many capability matches to retrieve before reranking.")
     parser.add_argument("--final-top-k", type=int, default=3, help="How many capability matches to keep after reranking.")
     parser.add_argument(

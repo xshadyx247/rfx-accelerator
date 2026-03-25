@@ -1,1 +1,57 @@
-We adhere to industry-standard compliance frameworks such as GDPR, ISO 27001, and SOC 2. Regular audits and controls ensure regulatory compliance and data protection.
+COMPLIANCE — POLICIES, REQUIREMENTS & CAPABILITIES
+===================================================
+
+OVERVIEW
+Compliance is a foundational pillar of our delivery model. We maintain a comprehensive, continuously updated compliance programme that spans regulatory requirements, industry standards, and client-specific mandates. Our Governance, Risk and Compliance (GRC) practice provides clients with assurance that solutions we design, build, and operate meet applicable legal, regulatory, and contractual obligations across geographies and sectors.
+
+CERTIFICATION PORTFOLIO
+Our organisation holds and maintains the following certifications, with scope documentation and current certificates available upon request:
+
+  Information Security & Privacy:
+  - ISO/IEC 27001:2022 (Information Security Management System) — organisation-wide
+  - ISO/IEC 27017:2015 (Cloud Security Controls)
+  - ISO/IEC 27018:2019 (Protection of PII in Public Cloud)
+  - SOC 2 Type II (Security, Availability, Confidentiality, Processing Integrity, Privacy)
+  - SOC 1 Type II (available for engagements with financial reporting implications)
+  - Cyber Essentials Plus (UK public sector)
+
+  Quality & Service Management:
+  - ISO 9001:2015 (Quality Management System)
+  - ISO/IEC 20000-1:2018 (IT Service Management)
+  - ISO 22301:2019 (Business Continuity Management)
+
+  Sector-Specific:
+  - PCI DSS v4.0 (Qualified Security Assessor-validated, for payment environments)
+  - HIPAA / HITECH compliance programme (US healthcare sector)
+  - FedRAMP authorization (applicable US federal programmes)
+  - IRAP assessment (Australian Government cloud workloads)
+
+REGULATORY FRAMEWORKS SUPPORTED
+We have deep programme experience supporting clients' compliance obligations under:
+- GDPR (EU/UK) and associated Member State legislation
+- CCPA / CPRA (California, USA)
+- DPDP Act 2023 (India)
+- DORA (EU Digital Operational Resilience Act) — financial services readiness
+- NIS2 Directive (EU) — critical infrastructure sectors
+- SEC Cybersecurity Disclosure Rules (US-listed companies)
+- FCA operational resilience requirements (UK financial services)
+- NHS Data Security and Protection Toolkit (UK healthcare)
+
+COMPLIANCE PROGRAMME ELEMENTS
+Our internal compliance programme includes:
+- Annual risk assessments and risk register maintenance
+- Continuous control monitoring (CCM) using GRC platforms (ServiceNow GRC, OneTrust, Vanta, Drata)
+- Policy governance lifecycle: annual review, version control, owner accountability, attestation tracking
+- Third-party and supply chain due diligence: all sub-processors and key suppliers assessed annually against our vendor risk management framework
+- Data Processing Agreements (DPAs) executed with all processors of client personal data
+- Data Protection Impact Assessments (DPIAs) conducted for high-risk processing activities
+- Legal and regulatory watch service: horizon scanning for emerging obligations communicated to delivery teams quarterly
+
+COMPLIANCE IN DELIVERY
+Every client engagement is scoped with a compliance requirements register at project initiation. Solution architecture undergoes a compliance review checkpoint before design sign-off. Security and privacy-by-design principles are embedded in our SDLC. Compliance evidence (audit logs, configuration baselines, test results) is collected systematically throughout delivery and retained per applicable requirements.
+
+AUDIT SUPPORT
+We provide comprehensive audit support to clients and their regulators, including evidence packs, access to audit logs, architecture documentation, and subject matter expert availability. External auditors (Big Four, specialist firms) have been supported across financial services, healthcare, and public sector engagements.
+
+SUBCONTRACTOR & SUPPLY CHAIN COMPLIANCE
+Where subcontractors are engaged, equivalent compliance obligations are flowed down through contractual provisions. Subcontractor compliance status is tracked within our vendor risk management programme.

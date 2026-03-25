@@ -1,1 +1,50 @@
-We follow structured change management processes including impact analysis, approval workflows, and rollback strategies to ensure controlled and risk-free deployments.
+CHANGE MANAGEMENT — POLICIES, REQUIREMENTS & CAPABILITIES
+==========================================================
+
+OVERVIEW
+Our change management framework ensures that all modifications to production environments — whether infrastructure, application, configuration, or data — are assessed, authorised, tested, communicated, and executed in a controlled manner that minimises risk and service disruption. The framework is aligned with ITIL 4 practices and is adaptable to client-specific change governance requirements and tooling.
+
+CHANGE CLASSIFICATION
+All changes are classified at point of request to determine the appropriate level of assessment and approval:
+
+  Standard Changes:
+  Pre-approved, low-risk, repeatable changes with documented procedures (e.g. SSL certificate renewal, routine patching within agreed schedules). Executed from an approved catalogue without individual CAB review. Logged for audit purposes.
+
+  Normal Changes:
+  All planned changes that require individual assessment and approval. Sub-classified by impact:
+  - Minor: Low business impact, routine technical change (e.g. config update, minor release)
+  - Significant: Moderate impact requiring architect review and extended stakeholder notification (e.g. database schema change, infrastructure scaling event)
+  - Major: High business impact requiring full Change Advisory Board (CAB) review and executive sign-off (e.g. cloud migration cutover, platform version upgrade)
+
+  Emergency Changes:
+  Expedited process for changes required to restore service or mitigate critical security vulnerabilities. Executed with verbal/fast-track authorisation; full documentation completed retrospectively within 24 hours.
+
+CHANGE MANAGEMENT PROCESS
+1. Change Request (CR) raised via ITSM platform (ServiceNow / Jira Service Management / Remedy)
+2. Impact and risk assessment completed by change requester, reviewed by Technical Change Manager
+3. Test plan, rollback plan, and downtime assessment documented
+4. Peer/architect technical review completed
+5. Scheduled in the Forward Schedule of Change (FSC) with stakeholder notification
+6. Change Advisory Board (CAB) approval obtained (Normal-Major / all Significant changes above defined impact threshold)
+7. Pre-change verification checks completed in lower environment
+8. Change implemented with real-time progress updates in ITSM ticket
+9. Post-implementation review (PIR) completed; change closed or escalated to incident if unsuccessful
+10. Rollback executed if success criteria not met within agreed window
+
+CHANGE FREEZE PERIODS
+Change freezes are enforced during business-critical periods identified by the client (e.g. financial year-end, product launch periods, peak trading seasons). During freeze periods, only emergency changes and pre-approved standard changes may proceed. Freeze calendar is agreed at account level and published to all delivery teams at the start of each calendar quarter.
+
+ROLLBACK STRATEGY
+All Normal and Emergency changes must have a documented, tested rollback procedure before approval. For infrastructure changes, IaC version control and state management enable rapid rollback. For application deployments, blue-green and canary strategies allow instant traffic reversion. Database changes are preceded by full backups with verified restoration capability.
+
+TOOLING & INTEGRATION
+Change management integrates with CI/CD pipelines to enforce change approval gates before production deployments. Integration with monitoring platforms triggers automatic rollback or alerting if defined error thresholds are breached within the change validation window.
+
+CAB GOVERNANCE
+The Change Advisory Board meets on a defined cadence (weekly for normal cadence; ad hoc for urgent items) and includes representation from technical architecture, security, operations, and client stakeholders as appropriate. CAB decisions and rationale are documented and retained for audit.
+
+COMPLIANCE ALIGNMENT
+- ITIL 4 (Change Enablement practice)
+- ISO/IEC 20000-1:2018 (Clause 8.5: Change management)
+- SOC 2 Type II (CC8: Change Management)
+- ISO/IEC 27001:2022 (A.8.32: Change management)

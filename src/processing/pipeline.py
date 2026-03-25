@@ -67,8 +67,8 @@ def parse_args() -> argparse.Namespace:
     )
     parser.add_argument(
         "--gcs-prefix",
-        default="pipeline-chunks",
-        help="GCS object prefix for uploaded chunks. Defaults to pipeline-chunks.",
+        default=os.getenv("RFX_CHUNK_PREFIX", "pipeline-chunks"),
+        help="GCS object prefix for uploaded chunks. Defaults to RFX_CHUNK_PREFIX or pipeline-chunks.",
     )
     parser.add_argument(
         "--output",
@@ -157,13 +157,13 @@ def parse_args() -> argparse.Namespace:
     )
     parser.add_argument(
         "--vertex-endpoint-id",
-        default=None,
-        help="Vertex Vector Search endpoint id.",
+        default=os.getenv("VERTEX_ENDPOINT_ID") or os.getenv("RFX_VERTEX_ENDPOINT_ID"),
+        help="Vertex Vector Search endpoint id. Defaults to VERTEX_ENDPOINT_ID env var.",
     )
     parser.add_argument(
         "--vertex-deployed-index-id",
-        default=None,
-        help="Vertex deployed index id.",
+        default=os.getenv("VERTEX_DEPLOYED_INDEX_ID") or os.getenv("RFX_VERTEX_DEPLOYED_INDEX_ID"),
+        help="Vertex deployed index id. Defaults to VERTEX_DEPLOYED_INDEX_ID env var.",
     )
     parser.add_argument(
         "--semantic-weight",

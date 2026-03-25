@@ -1,1 +1,67 @@
-Our platform supports seamless integration with third-party systems using REST APIs, webhooks, and middleware. We ensure secure and scalable integration with minimal disruption to existing workflows.
+INTEGRATION — POLICIES, REQUIREMENTS & CAPABILITIES
+====================================================
+
+OVERVIEW
+Enterprise integration is a foundational capability of our digital transformation practice. We design, build, and operate integration architectures that connect cloud applications, legacy systems, data platforms, and third-party services — enabling seamless data flow, process automation, and real-time decision-making across the enterprise. Our integration practice covers API-led connectivity, event-driven architectures, ETL/ELT pipelines, and managed file transfer, delivered at scale with security, resilience, and observability built in.
+
+INTEGRATION ARCHITECTURE PATTERNS
+We implement integration patterns selected to match the specific latency, volume, reliability, and coupling requirements of each use case:
+
+  Synchronous / Request-Response:
+  - RESTful APIs (OpenAPI 3.1), GraphQL, gRPC
+  - Suitable for real-time lookups, transaction initiation, and user-facing interactions
+  - Governed via API gateway for security, throttling, and analytics
+
+  Asynchronous / Event-Driven:
+  - Message queues (Amazon SQS, Azure Service Bus, Google Pub/Sub, RabbitMQ)
+  - Event streaming (Apache Kafka, Amazon Kinesis, Azure Event Hubs, Confluent)
+  - Decouples producers and consumers; supports high-throughput and resilient processing
+  - Event schema registry enforced (Confluent Schema Registry, AWS Glue Schema Registry) to ensure contract governance
+
+  Batch / Bulk Data Transfer:
+  - ETL/ELT pipelines (Apache Spark, dbt, Informatica, Talend, AWS Glue, Azure Data Factory)
+  - Managed file transfer (SFTP, AS2, Azure Blob, S3) with PGP encryption
+  - Scheduled and trigger-based execution; full audit logging
+
+  Orchestration-Based:
+  - Workflow orchestration (Apache Airflow, AWS Step Functions, Azure Logic Apps, Camunda)
+  - Long-running multi-system business processes with compensation logic and retry strategies
+
+INTEGRATION PLATFORMS
+We are expert practitioners on leading iPaaS and middleware platforms, with certified delivery capability across:
+- MuleSoft Anypoint Platform
+- Azure Integration Services (APIM, Logic Apps, Service Bus, Event Grid)
+- AWS Integration Services (API Gateway, Step Functions, EventBridge, SQS/SNS)
+- Google Cloud Integration Services (Apigee, Pub/Sub, Dataflow, Cloud Tasks)
+- Dell Boomi / Boomi AtomSphere
+- Informatica Intelligent Data Management Cloud (IDMC)
+- Tibco BusinessWorks
+- IBM App Connect / IBM MQ (legacy and hybrid environments)
+- Workato (business-user-accessible automation)
+
+PRE-BUILT CONNECTORS & ACCELERATORS
+We maintain a library of pre-built, tested connectors and integration accelerators for major enterprise platforms, significantly reducing time-to-value:
+- ERP: SAP S/4HANA, Oracle EBS / Fusion, Microsoft Dynamics 365
+- CRM: Salesforce, HubSpot, MS Dynamics CRM
+- ITSM: ServiceNow, Jira Service Management, BMC Remedy
+- HRIS: Workday, SAP SuccessFactors, Oracle HCM
+- Data / Analytics: Snowflake, Databricks, BigQuery, Power BI
+- Collaboration: Microsoft Teams, Slack, Google Workspace
+- Payments & Finance: Stripe, Adyen, SAP Finance, Oracle Financials
+
+INTEGRATION SECURITY
+- All integrations enforced over encrypted transport (TLS 1.2+)
+- API authentication via OAuth 2.0, mTLS, or API key as appropriate to the integration pattern
+- Credentials and connection strings stored in secrets management vaults; never hardcoded
+- Payload encryption for sensitive data fields in message queues and event streams
+- Network-level controls: private endpoints, VPC peering, service endpoints to avoid public internet traversal
+- Integration logs do not capture sensitive data payloads by default; field-level masking applied
+
+ERROR HANDLING & RESILIENCE
+All integration pipelines implement structured error handling: dead-letter queues for unprocessable messages, configurable retry policies with exponential back-off, idempotency keys to prevent duplicate processing, and circuit breaker patterns to protect downstream systems from cascade failures. Alerts are triggered on dead-letter queue growth, error rate thresholds, and pipeline latency degradation.
+
+OBSERVABILITY
+End-to-end integration observability is provided through distributed tracing (OpenTelemetry), centralised log aggregation, and integration-specific dashboards covering: message throughput, processing latency, error rates, queue depths, and consumer lag. Integration health is included in managed service SLA reporting.
+
+GOVERNANCE
+An Integration Architecture Review is conducted for all new integration designs before development commences. An integration catalogue is maintained documenting all active integrations: endpoints, data flows, data classification, owner, SLA, and dependency map. Integration changes are subject to the change management process and regression testing.

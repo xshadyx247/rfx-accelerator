@@ -1,1 +1,48 @@
-We establish strong governance frameworks including policies, standards, and controls to ensure accountability, transparency, and compliance across operations.
+GOVERNANCE — POLICIES, REQUIREMENTS & CAPABILITIES
+===================================================
+
+OVERVIEW
+We establish robust governance frameworks across every client engagement to ensure accountability, transparency, strategic alignment, and controlled delivery. Our governance model operates at three levels — organisational, programme, and operational — and is tailored to the complexity and scale of each engagement. Effective governance is not an overhead; it is the mechanism through which risk is managed, decisions are made at the right level, and outcomes are verified.
+
+ORGANISATIONAL-LEVEL GOVERNANCE
+At the account level, our governance structure includes:
+- Executive Sponsor: Senior leader with accountability for the overall client relationship and commercial commitments
+- Account Delivery Lead: Responsible for overall programme health, resource allocation, and escalation resolution
+- Client Partner / Client Success Manager: Day-to-day relationship management and satisfaction monitoring
+- Security and Compliance Lead: Accountable for information security and regulatory compliance posture
+
+Governance at this level is exercised through Executive Steering Committees (ESC), convened quarterly (or as agreed), with agenda items including strategic direction, programme health review, escalation resolution, and commercial matters.
+
+PROGRAMME-LEVEL GOVERNANCE
+Programme governance is exercised through:
+- Programme Board / Governance Forum: Monthly cadence, attended by programme director, workstream leads, and client programme counterparts. Reviews RAG status, risks, issues, decisions, milestones, and budget.
+- Architecture Review Board (ARB): Reviews and approves significant technical decisions, technology selections, and design changes. Meets as needed; standing agenda item for major phases.
+- Change Control Board (CCB): Governs scope changes, assessing impact on schedule, cost, and risk before client approval.
+- Risk & Issue Register: Maintained throughout the programme life, with owners, mitigations, and escalation paths defined for every open item. Reviewed at every governance meeting.
+
+OPERATIONAL-LEVEL GOVERNANCE
+Day-to-day operations are governed through:
+- Sprint ceremonies (Planning, Review, Retrospective) and daily stand-ups for Agile delivery
+- Weekly status reporting: progress against plan, risks, issues, decisions required
+- Service review meetings (for managed service engagements): reviewing SLA performance, incident trends, capacity, and upcoming change activity
+
+DECISION-MAKING FRAMEWORK
+A RACI matrix is defined at programme initiation for all key decision categories, clarifying who is Responsible, Accountable, Consulted, and Informed. Decision thresholds are defined: operational decisions delegated to delivery leads; commercial or scope-impacting decisions escalated to Steering Committee.
+
+DOCUMENTATION & ARTEFACT MANAGEMENT
+All governance artefacts are maintained in an agreed document management platform (SharePoint, Confluence, or client-specified system) with version control, access control, and defined retention periods. Key artefacts include: Project Initiation Document (PID), RACI matrix, Risk & Issue Register, Decision Log, Programme Plan, Architecture Decision Records (ADRs), and Status Reports.
+
+DATA & AI GOVERNANCE (for data transformation programmes)
+For engagements involving data platforms, analytics, or AI/ML:
+- Data governance framework covering ownership, stewardship, quality, lineage, and classification
+- AI governance covering model risk management, explainability requirements, bias monitoring, and human oversight obligations
+- Alignment with applicable frameworks: DAMA-DMBOK, DCAM, EU AI Act (for EU-deployed AI systems), NIST AI RMF
+
+FINANCIAL GOVERNANCE
+Budget tracking against approved spend is reported at each Programme Board. Earned Value Management (EVM) metrics (CPI, SPI) are used on fixed-price and milestone-based engagements. Change requests with financial impact are subject to formal approval before resource commitment.
+
+ESG & RESPONSIBLE DELIVERY
+Our governance framework incorporates ESG commitments: carbon reporting for cloud infrastructure, supplier diversity tracking, and responsible AI principles. ESG performance is reported to client Steering Committees on request.
+
+AUDIT READINESS
+All governance records are maintained in an audit-ready state. We support client internal audit, external audit, and regulatory inspection activities with evidence packs, access to records, and subject matter expert availability.

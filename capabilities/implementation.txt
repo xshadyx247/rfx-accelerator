@@ -1,1 +1,65 @@
-Our implementation approach includes planning, design, development, testing, and deployment phases. We follow agile methodologies to ensure iterative delivery and continuous improvement.
+IMPLEMENTATION — POLICIES, REQUIREMENTS & CAPABILITIES
+=======================================================
+
+OVERVIEW
+Our implementation methodology has been refined across hundreds of digital transformation engagements spanning cloud migration, ERP modernisation, data platform build-out, AI/ML deployment, and enterprise application development. We combine the structure of proven delivery frameworks with the adaptability of agile execution, ensuring programmes are delivered on time, within budget, and to agreed quality standards — while remaining responsive to evolving client requirements.
+
+DELIVERY METHODOLOGY
+We employ a hybrid delivery model that blends Agile (Scrum, Kanban, SAFe) with structured programme management gates, scaled to engagement complexity:
+
+  Discovery & Inception (Weeks 1–4 typically):
+  - Stakeholder alignment workshops and requirements elaboration
+  - Current-state assessment and gap analysis
+  - Solution architecture design and validation
+  - Delivery plan, RACI, risk register, and governance framework established
+  - Definition of Done and acceptance criteria agreed
+  - Project Initiation Document (PID) and Statement of Work (SoW) signed off
+
+  Design & Build (Iterative Sprints):
+  - Two-week sprint cadence as default; adjusted for engagement context
+  - Architecture Decision Records (ADRs) maintained for all significant technical decisions
+  - Infrastructure-as-Code (IaC) written and peer-reviewed from day one
+  - Working software demonstrated at the end of every sprint
+  - Automated test coverage targets enforced (minimum 80% unit test coverage; integration and E2E tests for critical paths)
+  - Security scans (SAST, DAST, SCA) integrated into CI/CD pipeline
+
+  Test & Validate:
+  - System Integration Testing (SIT) in dedicated environment
+  - User Acceptance Testing (UAT) facilitated with client business users
+  - Performance testing against agreed load profiles
+  - Security and penetration testing prior to production release
+  - Defect management with defined severity SLAs for resolution
+
+  Deploy & Go-Live:
+  - Production deployment using zero-downtime strategies (blue-green, canary, rolling)
+  - Go/No-Go readiness checklist validated with all stakeholders
+  - Hypercare support period (typically 2–4 weeks post-go-live) with elevated team availability
+  - Cutover runbook executed and timed; rollback capability confirmed pre-deployment
+
+  Stabilise & Transition:
+  - Hypercare defects prioritised and resolved
+  - Knowledge transfer to client operations team (runbooks, architecture documentation, training)
+  - Transition to BAU support structure completed with formal handover acceptance
+
+PROGRAMME MANAGEMENT
+Engagements are managed using industry-standard tooling: Jira / Azure DevOps for sprint and backlog management; Confluence / SharePoint for documentation; MS Project / Smartsheet for Gantt planning on waterfall-component activities. Weekly status reports are issued covering progress, RAG status, risks, issues, and next-period activities.
+
+RESOURCING MODEL
+Implementation teams are structured around a proven squad model: Product Owner, Delivery Lead/Scrum Master, Solution Architect, Developers (front-end, back-end, data), QA Engineers, DevSecOps Engineers, and Change Management Lead. Resource profiles and CVs are provided for client approval prior to engagement start.
+
+QUALITY ASSURANCE
+Quality is governed through a Quality Management Plan aligned with ISO 9001:2015. Peer code reviews are mandatory for all production-bound code. Definition of Done includes code review, test coverage, documentation, and security scan pass. Major milestones are subject to independent quality gate reviews.
+
+ACCELERATORS & REUSABLE ASSETS
+We bring a library of proprietary accelerators to every engagement — reducing delivery time and risk:
+- Cloud landing zone templates (AWS, Azure, GCP) — pre-configured, security-hardened, policy-compliant
+- CI/CD pipeline blueprints (GitHub Actions, Azure DevOps, GitLab CI)
+- Data platform accelerators (Snowflake, Databricks, BigQuery reference architectures)
+- API and microservices scaffolding frameworks
+- Test automation frameworks pre-integrated with BDD tooling (Cucumber, Playwright, Selenium)
+
+RISK MANAGEMENT
+A risk register is maintained throughout delivery, reviewed at every sprint review and governance meeting. Risks are scored by probability and impact; mitigations are assigned owners and target dates. Dependency mapping identifies external blockers and triggers escalation processes.
+
+ONSHORE / NEARSHORE / OFFSHORE DELIVERY
+We offer flexible delivery models — onshore, nearshore, offshore, and hybrid — to balance cost efficiency with collaboration needs. Follow-the-sun delivery is available for accelerated timelines. All team members, regardless of location, operate to the same quality standards, security controls, and communication protocols.

@@ -1,1 +1,62 @@
-We support secure and efficient data migration with validation, transformation, and reconciliation processes. Data integrity and minimal downtime are ensured during migration.
+DATA MIGRATION — POLICIES, REQUIREMENTS & CAPABILITIES
+=======================================================
+
+OVERVIEW
+Data migration is a core competency of our digital transformation practice. We have delivered migrations across cloud, on-premise, and hybrid environments, covering ERP systems, data warehouses, operational databases, file repositories, and SaaS platforms. Our methodology prioritises data integrity, completeness, security, and business continuity, with a structured approach that accounts for complexity, data volume, and criticality from discovery through to post-migration validation.
+
+MIGRATION METHODOLOGY
+We follow a phased migration methodology aligned with recognised frameworks (DAMA-DMBOK, cloud provider Well-Architected frameworks):
+
+  Phase 1 — Discover & Assess:
+  - Data inventory and profiling: structure, volume, quality, lineage, and sensitivity classification
+  - Source system analysis: connectivity, extraction capabilities, and performance impact assessment
+  - Migration complexity scoring and risk register creation
+  - Selection of migration pattern (Big Bang, Phased/Wave, Parallel Run, Strangler Fig)
+
+  Phase 2 — Design:
+  - Source-to-target data mapping and transformation specification
+  - Data cleansing and enrichment rules definition
+  - Reconciliation and acceptance criteria agreed with client data owners
+  - Migration tooling selection and architecture design
+  - Cut-over and rollback strategy documented
+
+  Phase 3 — Build & Test:
+  - Extract, Transform, Load (ETL/ELT) pipeline development
+  - Data cleansing routines implemented
+  - Migration dry runs conducted in lower environments
+  - Performance benchmarking (volume, duration, parallel thread configuration)
+  - Data quality checks and reconciliation reports validated against acceptance criteria
+
+  Phase 4 — Execute:
+  - Rehearsal migrations with production-representative data volumes
+  - Stakeholder readiness confirmation and go/no-go gate
+  - Production migration executed with real-time monitoring
+  - Automated reconciliation: row counts, checksums, business-rule validation
+  - Issue triage and resolution team on standby throughout migration window
+
+  Phase 5 — Validate & Close:
+  - Post-migration sign-off by client data owners
+  - Source system decommission or read-only retention as agreed
+  - Migration artefacts archived; lessons learned documented
+
+TOOLING
+Migration tooling selection is driven by source/target platform and volume requirements. Platforms commonly used include AWS Database Migration Service (DMS), Azure Database Migration Service, Google Database Migration Service, Informatica, Talend, dbt, Apache Spark (for large-scale transformations), Fivetran, Airbyte, and custom Python/Spark pipelines for complex transformations.
+
+DATA QUALITY & VALIDATION
+Data quality is measured pre- and post-migration across standard dimensions: completeness, accuracy, consistency, timeliness, uniqueness, and validity. Automated reconciliation reports compare source and target record counts, key field values, and derived metrics. Exceptions are classified by severity and resolved before sign-off. A data quality baseline report is produced at discovery phase and compared against post-migration results to demonstrate improvement or preservation.
+
+DATA SECURITY DURING MIGRATION
+- All data in transit is encrypted (TLS 1.2+); data at rest in staging environments is encrypted (AES-256)
+- Staging environments are network-isolated and access-restricted to migration team members
+- Personally Identifiable Information (PII) and sensitive data is masked or tokenised in non-production migration environments
+- Data is not retained in staging environments beyond the agreed migration window
+- Migration access credentials are revoked immediately upon migration completion
+
+MINIMAL BUSINESS DISRUPTION
+Cut-over windows are planned during agreed low-impact periods. For zero-downtime migrations, we implement change data capture (CDC) replication to keep source and target in sync up to the final cut-over moment. Parallel run periods, where both legacy and new systems operate simultaneously for validation, are supported.
+
+COMPLIANCE
+Data migration activities comply with GDPR / DPDP / CCPA obligations — including purpose limitation and data minimisation principles. A Data Protection Impact Assessment (DPIA) is conducted where migrations involve large volumes of personal data or cross-border transfers.
+
+TRACK RECORD
+We have successfully delivered migrations across financial services, retail, healthcare, manufacturing, and public sector clients, including migrations to AWS, Azure, GCP, Snowflake, SAP S/4HANA, Salesforce, and ServiceNow. Reference engagements are available upon request.

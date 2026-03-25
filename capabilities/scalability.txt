@@ -1,1 +1,64 @@
-Our solution is built on cloud-native architecture enabling horizontal and vertical scalability. It can handle increasing workloads without compromising performance.
+SCALABILITY — POLICIES, REQUIREMENTS & CAPABILITIES
+====================================================
+
+OVERVIEW
+Every solution we architect is designed to scale — horizontally, vertically, and geographically — in response to growing user volumes, data scale, transactional load, and geographic expansion. Scalability is a mandatory non-functional requirement captured at project inception and validated through performance testing, ensuring systems remain performant and cost-efficient as business demands evolve. We reject over-provisioned, monolithic architectures in favour of elastic, cloud-native designs that scale at the speed of business.
+
+SCALABILITY DESIGN PRINCIPLES
+Our architecture practice enforces the following scalability principles:
+
+  Stateless Application Design:
+  Application tiers are designed to be stateless wherever possible — session state externalised to distributed caches (Redis, Memcached, DynamoDB), enabling any instance to handle any request. This is a prerequisite for effective horizontal auto-scaling.
+
+  Microservices & Decoupled Architecture:
+  Decomposing monolithic applications into independently deployable microservices or domain services allows individual components to scale based on their specific load — avoiding the waste of scaling an entire application for a bottleneck in one service.
+
+  Event-Driven & Asynchronous Processing:
+  Heavy workloads are decoupled from synchronous user interactions via message queues and event streams, allowing backend processing to scale independently and preventing load spikes from impacting front-end response times.
+
+  Database Scalability Patterns:
+  - Read replicas for read-heavy workloads
+  - Connection pooling (PgBouncer, RDS Proxy) to maximise database connection efficiency
+  - Database sharding for extreme write-scale requirements
+  - NoSQL databases (DynamoDB, Cosmos DB, Bigtable) for workloads requiring near-unlimited horizontal scale
+  - Data warehouse separation from OLTP for analytics workloads (Snowflake, BigQuery, Redshift)
+
+  Global Scale:
+  - Multi-region deployment with global traffic routing (AWS Global Accelerator, Azure Front Door, Cloudflare)
+  - Content Delivery Networks (CDN) for static asset delivery at global scale with low latency
+  - Data replication and residency strategies aligned to geographic expansion plans
+
+AUTO-SCALING CAPABILITIES
+Cloud-native auto-scaling is configured as standard for all production workloads:
+
+  Horizontal Pod Autoscaler (HPA) — Kubernetes:
+  - Scales pod replicas based on CPU utilisation, memory, or custom metrics (queue depth, RPS)
+  - Cluster Autoscaler provisions additional nodes when pod scheduling is constrained by resource limits
+
+  Cloud Provider Auto-Scaling Groups:
+  - AWS Auto Scaling Groups, Azure VM Scale Sets, GCP Managed Instance Groups
+  - Scaling policies based on CloudWatch/Azure Monitor/Cloud Monitoring metrics
+  - Scheduled scaling for known demand patterns (batch processing windows, business hours)
+
+  Serverless / Function-Based Scale:
+  - AWS Lambda, Azure Functions, Google Cloud Functions / Cloud Run scale to zero when idle and to thousands of concurrent instances on demand
+  - Ideal for event-driven workloads and variable traffic patterns
+
+SCALABILITY TESTING
+Scalability is validated before every major production release through structured performance testing:
+- Baseline load tests establish performance at expected concurrency levels
+- Stress tests identify the inflection point at which performance degrades or auto-scaling kicks in
+- Spike tests validate auto-scaling response time and behaviour under sudden load increases
+- Scale-down tests verify that scale-in behaviour does not disrupt in-flight requests
+
+Test results confirm that scaling targets (e.g. system sustains 10× normal load within 5 minutes of auto-scale trigger) are met before production release.
+
+CAPACITY PLANNING & SCALABILITY ROADMAP
+Annual capacity planning reviews combine historical utilisation data with business growth forecasts to project future infrastructure requirements. Scalability constraints are identified early, enabling architectural evolution to be planned and budgeted — avoiding crisis-driven rearchitecting. FinOps practices ensure that right-sizing accompanies scale-out, maintaining cost efficiency.
+
+SCALABILITY TRACK RECORD
+We have designed and operated platforms scaling from hundreds to millions of concurrent users:
+- eCommerce platforms sustaining 50,000+ concurrent users during flash-sale events
+- Financial data platforms processing 500,000+ transactions per second on peak trading days
+- Healthcare data platforms managing petabyte-scale medical imaging repositories
+- SaaS platforms with multi-tenant architectures supporting 10,000+ enterprise tenants

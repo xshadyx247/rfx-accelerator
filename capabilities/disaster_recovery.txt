@@ -1,1 +1,70 @@
-We have a comprehensive disaster recovery strategy including data backups, failover mechanisms, and recovery procedures. Recovery Time Objective (RTO) and Recovery Point Objective (RPO) are clearly defined.
+DISASTER RECOVERY — POLICIES, REQUIREMENTS & CAPABILITIES
+==========================================================
+
+OVERVIEW
+Our disaster recovery (DR) programme ensures that, in the event of a major disruption — including infrastructure failure, data centre outage, ransomware, or natural disaster — client systems and data can be restored within defined Recovery Time Objectives (RTO) and Recovery Point Objectives (RPO). DR is designed, documented, tested, and continuously improved as an integral component of every managed service engagement, aligned with ISO 22301:2019 Business Continuity Management principles.
+
+RECOVERY OBJECTIVES
+Recovery commitments are defined at engagement inception based on workload criticality and client business requirements:
+
+  Tier 1 — Mission Critical (e.g. trading platforms, patient systems, payment processing):
+  - RTO: ≤ 1 hour
+  - RPO: ≤ 15 minutes
+  - DR Strategy: Active-Active multi-region or Warm Standby
+
+  Tier 2 — Business Critical (e.g. ERP, CRM, core internal applications):
+  - RTO: ≤ 4 hours
+  - RPO: ≤ 1 hour
+  - DR Strategy: Warm Standby or Pilot Light
+
+  Tier 3 — Standard (e.g. reporting, non-critical operational systems):
+  - RTO: ≤ 24 hours
+  - RPO: ≤ 4 hours
+  - DR Strategy: Backup and Restore or Pilot Light
+
+Custom RTO/RPO targets are supported and contractually committed in the Service Level Agreement.
+
+DR ARCHITECTURE PATTERNS
+  Active-Active:
+  Traffic distributed across two or more live regions simultaneously. Failover is instantaneous; no manual intervention required. Used for highest-criticality workloads. Supported on AWS (multi-region), Azure (paired regions + Availability Zones), and GCP (multi-region).
+
+  Warm Standby:
+  A scaled-down but fully functional replica of the production environment runs continuously in the DR region, updated in near-real-time. Failover requires scaling the standby to full capacity — typically achievable in 15–60 minutes. Cost-effective for Tier 2 workloads.
+
+  Pilot Light:
+  Core infrastructure components (databases with replication, core services) run in DR region; application tiers are provisioned on demand via IaC automation during a DR event. Suitable for Tier 3 workloads.
+
+  Backup and Restore:
+  Full environment snapshots are restored from backup storage in the DR region. Used for lowest-criticality workloads or where extended RTO is acceptable. Recovery is initiated via automated runbooks.
+
+DR PLAN DOCUMENTATION
+A DR Plan is produced for each engagement, covering:
+- Scope and system inventory with criticality classification
+- DR architecture diagrams and replication topology
+- Defined disaster declaration criteria and decision authority
+- Step-by-step failover and failback runbooks
+- Communication and escalation contacts (internal and client)
+- Dependencies on third-party services and their DR capabilities
+- Data integrity verification procedures post-failover
+
+DR TESTING
+DR capability is validated through a structured testing programme:
+- Tabletop exercises: semi-annual, testing team knowledge of procedures without live activation
+- Component-level failover tests: quarterly, testing individual database failover, load balancer failover, etc.
+- Full DR simulation (planned): annual, full production workload failover to DR region with RTO/RPO measurement
+- Unannounced DR tests: conducted on a rotating basis for Tier 1 workloads
+
+All test results — including actual RTO/RPO achieved, issues identified, and remediation actions — are documented in test reports shared with client governance stakeholders.
+
+RANSOMWARE RESILIENCE
+DR planning explicitly accounts for ransomware scenarios, including:
+- Immutable backup storage (WORM) to protect against backup deletion or encryption
+- Backup copies held in isolated accounts/subscriptions not accessible from production
+- Network segmentation to limit blast radius
+- Incident response playbooks for ransomware scenarios integrated with DR activation
+
+CONTINUOUS IMPROVEMENT
+Post-incident reviews (PIRs) following any DR activation or near-miss feed improvement actions back into the DR plan and testing schedule. DR maturity is assessed annually against cloud provider DR frameworks (AWS Disaster Recovery of Workloads on AWS whitepaper, Azure Site Recovery guidance) and ISO 22301.
+
+GOVERNANCE & REPORTING
+DR status — including backup health, replication lag, last test date, and outstanding improvement actions — is included in monthly governance reporting. DR configuration changes are subject to the change management process.

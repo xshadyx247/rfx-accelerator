@@ -1,1 +1,65 @@
-We conduct comprehensive testing including unit, integration, system, and user acceptance testing (UAT). Automated testing ensures reliability and faster release cycles.
+TESTING — POLICIES, REQUIREMENTS & CAPABILITIES
+================================================
+
+OVERVIEW
+Quality assurance and testing are embedded throughout our delivery lifecycle — not appended at the end. Our testing philosophy is shift-left: identifying defects as early as possible, where they are cheapest to fix, through a combination of automated continuous testing in CI/CD pipelines, structured manual testing for user experience validation, and specialist testing for performance, security, and accessibility. Every engagement operates under a Test Strategy agreed with the client at project inception.
+
+TEST STRATEGY & COVERAGE
+A Test Strategy document is produced at engagement initiation, covering: test scope and objectives, testing types to be applied, entry and exit criteria per test phase, defect management process, tooling, roles and responsibilities, and environment strategy.
+
+TESTING TYPES
+
+  Unit Testing:
+  Automated tests written by developers covering individual functions, methods, and components in isolation. Minimum code coverage target: 80% for business-critical code. Executed on every commit in the CI pipeline. Frameworks: JUnit, pytest, NUnit, Jest, Mocha (language-appropriate).
+
+  Integration Testing:
+  Validates interactions between integrated components, services, and external systems. Covers API contract testing (Pact for consumer-driven contract testing), database integration, and message queue interactions. Executed in CI pipeline post-unit test stage.
+
+  System Integration Testing (SIT):
+  End-to-end testing across the full integrated system, validating business process flows against functional specifications. Executed in a dedicated SIT environment representative of production. Managed by the QA team; defects tracked to resolution before UAT entry.
+
+  User Acceptance Testing (UAT):
+  Facilitated with client business users and subject matter experts, validating the solution against business requirements and real-world usage scenarios. UAT sign-off is a gate condition for production deployment. Our team provides UAT facilitation, environment management, defect triage, and test result documentation.
+
+  Regression Testing:
+  Automated regression suite run on every release and significant configuration change to confirm that existing functionality has not been broken. Regression suite is maintained and updated as new features are delivered.
+
+  Performance Testing:
+  Load, stress, soak, spike, and baseline testing as described in the Performance capability document. Tools: k6, Gatling, JMeter, Locust, Azure Load Testing.
+
+  Security Testing:
+  - SAST (Static Application Security Testing): SonarQube, Checkmarx, Semgrep — integrated in CI pipeline
+  - DAST (Dynamic Application Security Testing): OWASP ZAP, Burp Suite — executed against deployed environments
+  - SCA (Software Composition Analysis): Snyk, OWASP Dependency-Check — on every build
+  - Annual third-party penetration testing (CREST/CHECK-accredited)
+  - Infrastructure security scanning: Wiz, Prisma Cloud, AWS Security Hub
+
+  Accessibility Testing:
+  WCAG 2.2 Level AA compliance validated via automated tools (Axe, Lighthouse) and manual testing with assistive technologies (screen readers: NVDA, JAWS, VoiceOver). Required for all public-facing and government-sector applications.
+
+  Exploratory Testing:
+  Structured exploratory testing sessions conducted by experienced QA engineers to identify issues not captured by scripted test cases — particularly important for complex user journeys and edge cases.
+
+  Smoke Testing:
+  Lightweight automated verification suite executed immediately post-deployment to confirm core functionality is operational before full regression testing proceeds.
+
+TEST ENVIRONMENTS
+A structured environment strategy ensures test activities do not impact production:
+- Development: per-developer or feature-branch environments, ephemeral
+- Integration / Test: stable environment for SIT; refreshed from production snapshot monthly
+- Staging / Pre-Production: production-equivalent configuration; used for final validation and performance testing
+- Production: governed access; smoke tests only post-deployment
+
+Environment provisioning is automated via IaC (Terraform / Bicep / CloudFormation) to ensure consistency and reduce environment drift.
+
+DEFECT MANAGEMENT
+Defects are logged in the ITSM / project management platform (Jira, Azure DevOps) with: description, steps to reproduce, severity, priority, environment, screenshots/logs. Severity classification: Critical, High, Medium, Low. Critical and High severity defects must be resolved before production release. Defect metrics (open/closed by severity, age, escape rate) are reported weekly.
+
+TEST AUTOMATION STRATEGY
+Our target is ≥70% automated test coverage across the test pyramid: high unit test coverage, a stable integration test layer, and a lean but comprehensive E2E suite. Automation investment is prioritised on high-frequency, high-risk test cases. CI/CD integration means automated tests run on every code commit, providing fast feedback to developers.
+
+TOOLING SUMMARY
+- Test management: Xray for Jira, Azure Test Plans, Zephyr
+- Automation frameworks: Selenium, Playwright, Cypress (web); Appium (mobile); RestAssured, Postman/Newman (API)
+- BDD: Cucumber, SpecFlow
+- CI integration: GitHub Actions, Azure DevOps, GitLab CI, Jenkins

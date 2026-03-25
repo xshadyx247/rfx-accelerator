@@ -2,8 +2,12 @@
 
 from __future__ import annotations
 
+from dotenv import load_dotenv
+load_dotenv()
+
 import argparse
 import json
+import os
 from pathlib import Path
 from typing import Dict, Iterable, List, Optional
 
@@ -24,12 +28,18 @@ def parse_args() -> argparse.Namespace:
     )
     parser.add_argument(
         "--output",
-        default=str(PROJECT_ROOT / "data" / "outputs" / "capabilities.jsonl"),
+        default=os.getenv(
+            "RFX_CAPABILITY_INDEX",
+            str(PROJECT_ROOT / "data" / "outputs" / "capabilities.jsonl"),
+        ),
         help="Output JSONL path for the local retrieval index.",
     )
     parser.add_argument(
         "--vertex-output",
-        default=str(PROJECT_ROOT / "data" / "outputs" / "capabilities.vertex.json"),
+        default=os.getenv(
+            "RFX_CAPABILITY_VERTEX_OUTPUT",
+            str(PROJECT_ROOT / "data" / "outputs" / "capabilities.vertex.json"),
+        ),
         help="Output JSONL path for Vertex Vector Search import.",
     )
     parser.add_argument("--project-id", default=None, help="Optional GCP project id override.")

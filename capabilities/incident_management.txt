@@ -1,1 +1,62 @@
-We follow a structured incident management process including detection, logging, prioritization, and resolution. Root cause analysis is conducted to prevent recurrence.
+INCIDENT MANAGEMENT — POLICIES, REQUIREMENTS & CAPABILITIES
+============================================================
+
+OVERVIEW
+Our incident management process ensures that any unplanned disruption or degradation of service is detected rapidly, triaged accurately, communicated transparently, and resolved efficiently — minimising business impact and preventing recurrence. The process is aligned with ITIL 4 Incident Management practice and adapted to the pace and automation expectations of cloud-native operations. All managed service engagements operate under a documented Incident Management Plan agreed with the client at service commencement.
+
+INCIDENT CLASSIFICATION & PRIORITY
+All incidents are classified by impact and urgency to determine priority and response commitments:
+
+  Priority 1 — Critical:
+  - Definition: Complete loss of a production service or critical business function; significant financial, reputational, or regulatory impact
+  - Initial Response: ≤ 15 minutes
+  - Update Frequency: Every 30 minutes until resolved
+  - Target Resolution: ≤ 4 hours (Tier 1 SLA); bridge call activated immediately
+
+  Priority 2 — High:
+  - Definition: Significant degradation of a production service; major functionality unavailable; workaround not viable
+  - Initial Response: ≤ 30 minutes
+  - Update Frequency: Every 1 hour
+  - Target Resolution: ≤ 8 hours
+
+  Priority 3 — Medium:
+  - Definition: Partial service degradation; workaround available; limited business impact
+  - Initial Response: ≤ 2 hours
+  - Update Frequency: Every 4 hours
+  - Target Resolution: ≤ 24 hours (business hours)
+
+  Priority 4 — Low:
+  - Definition: Minimal business impact; cosmetic issues, queries, or informational requests
+  - Initial Response: ≤ 8 business hours
+  - Target Resolution: ≤ 5 business days
+
+INCIDENT MANAGEMENT PROCESS
+1. Detection: Automated monitoring alerts (Datadog, Dynatrace, CloudWatch, Azure Monitor, PagerDuty) or manual user report received via ITSM portal, email, phone, or chat
+2. Logging: Incident record created in ITSM system (ServiceNow / Jira Service Management) within 5 minutes of detection; unique reference assigned
+3. Classification & Prioritisation: Priority assigned; on-call engineer confirmed as incident owner
+4. Initial Diagnosis: Rapid triage to identify affected components, scope, and blast radius
+5. Escalation: Major incidents trigger automated escalation to senior engineers, service delivery manager, and client contact per the escalation matrix
+6. Bridge / War Room: P1 incidents activate a dedicated bridge call with all relevant technical responders and client representatives
+7. Resolution & Restoration: Service restored using approved remediation actions or workarounds; client notified
+8. Closure: Incident record updated with resolution detail, timeline, and client confirmation of service restoration
+9. Post-Incident Review (PIR): Completed within 5 business days for P1; within 10 business days for P2
+
+POST-INCIDENT REVIEW (PIR) / ROOT CAUSE ANALYSIS (RCA)
+PIRs are blameless in nature, focused on systemic improvement rather than individual fault. Standard RCA methodology (5-Whys, Fishbone / Ishikawa) is applied. Output includes: timeline of events, root cause identification, contributing factors, impact assessment, and a time-bound action plan to prevent recurrence. PIR reports are shared with client stakeholders and tracked to completion.
+
+MAJOR INCIDENT MANAGEMENT
+A dedicated Major Incident Manager (MIM) role is activated for all P1 incidents, coordinating technical resolution, stakeholder communications, and escalation management — freeing the technical resolver teams to focus on diagnosis and fix. Communications to impacted stakeholders follow a pre-agreed template and distribution list.
+
+STATUS PAGE & COMMUNICATION
+A real-time service status page (powered by Statuspage / Freshstatus or integrated with client communication platforms) provides live incident status, severity, affected components, and timeline updates. Notifications are pushed via email, SMS, Teams/Slack webhooks, and RSS feed to subscribed stakeholders.
+
+TOOLING INTEGRATION
+Incident management is integrated with:
+- Monitoring platforms for automated incident creation
+- On-call scheduling tools (PagerDuty, OpsGenie) for escalation routing
+- CI/CD pipelines for deployment correlation
+- CMDB for configuration item linkage and impact mapping
+- Knowledge base for known-error matching and resolution guidance
+
+CONTINUOUS IMPROVEMENT
+Incident trends are analysed monthly: volume by priority, mean time to detect (MTTD), mean time to acknowledge (MTTA), mean time to resolve (MTTR), and repeat incident rate. Trends and improvement actions are reported in monthly service reviews. A reduction in repeat incidents is a key operational KPI tracked across all managed service accounts.

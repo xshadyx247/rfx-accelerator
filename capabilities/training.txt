@@ -1,1 +1,76 @@
-We provide comprehensive training programs including user guides, documentation, and hands-on sessions. Training ensures users are सक्षम and confident in using the system effectively.
+TRAINING — POLICIES, REQUIREMENTS & CAPABILITIES
+=================================================
+
+OVERVIEW
+Effective training and knowledge transfer are essential to the long-term success of any digital transformation programme. We design and deliver comprehensive training programmes that equip client teams — from frontline users to technical administrators and senior leaders — with the knowledge, skills, and confidence to adopt, operate, and evolve the solutions we deliver. Training is never an afterthought; it is planned from programme inception and treated as a critical workstream in the change management and adoption strategy.
+
+TRAINING NEEDS ANALYSIS
+Every engagement begins with a Training Needs Analysis (TNA) to understand:
+- Audience segments: executive stakeholders, business users, power users, system administrators, technical operations teams, developers
+- Current skills baseline and gap assessment
+- Learning preferences and accessibility requirements
+- Time and scheduling constraints
+- Available delivery channels (classroom, virtual, self-paced)
+- Regulatory or compliance-driven training obligations
+
+The TNA outputs a Training Plan detailing: audience segments, learning objectives, content modules, delivery format, schedule, and success metrics.
+
+TRAINING PROGRAMME DESIGN
+Training content is designed following instructional design best practices (ADDIE / SAM framework):
+- Learning objectives defined at Bloom's Taxonomy levels appropriate to the audience
+- Content structured in logical modules with clear progression
+- Worked examples drawn from the client's actual business processes and data (not generic product demos)
+- Assessments embedded to verify comprehension and identify knowledge gaps
+- Materials reviewed by client subject matter experts before delivery
+
+DELIVERY FORMATS
+We offer flexible delivery formats to accommodate different audiences, geographies, and learning styles:
+
+  Instructor-Led Training (ILT):
+  - Live classroom or virtual sessions delivered by experienced trainers with platform expertise
+  - Interactive: Q&A, hands-on exercises in sandbox/training environments, scenario-based problem solving
+  - Session sizes: up to 15 participants for interactive workshops; up to 30 for lecture-format overviews
+  - Train-the-trainer sessions available to build internal client training capacity
+
+  Virtual Instructor-Led Training (VILT):
+  - Delivered over Microsoft Teams, Zoom, or client-preferred platform
+  - Interactive features: breakout rooms, polls, shared screens, hands-on lab environments
+  - Recorded for later reference (subject to participant consent)
+
+  eLearning / Self-Paced:
+  - SCORM-compliant eLearning modules deployed via client LMS (Workday Learning, Cornerstone, SAP SuccessFactors, Moodle, or similar)
+  - Available 24×7; progress and assessment scores tracked
+  - Ideal for high-volume user populations and ongoing new-starter onboarding
+  - Refresher modules for system updates and new feature releases
+
+  Job Aids & Reference Materials:
+  - Quick reference guides, laminated desk aids, process flow diagrams
+  - Role-specific cheat sheets highlighting the tasks most relevant to each user segment
+  - Embedded in-application guidance (walkthroughs, tooltips, contextual help) where the platform supports it
+
+  User Documentation:
+  - End-user guides (task-based, role-specific)
+  - System administration guides
+  - Technical runbooks for operations teams
+  - Architecture documentation for internal technical teams
+  - All documentation version-controlled and updated with each release
+
+TRAINING ENVIRONMENTS
+Training is conducted in dedicated training environments — never in production. Training environments are provisioned with representative (anonymised) data and refreshed periodically. Where cloud-based sandboxes are used, cost management ensures training environments are deprovisioned after use.
+
+CHANGE ADOPTION & COMMUNICATIONS
+Training is integrated with our broader Change Management and Organisational Change Management (OCM) practice. We support clients in building adoption plans that address awareness, desire, knowledge, ability, and reinforcement (ADKAR model). Communication campaigns, champions networks, and feedback mechanisms complement training delivery to drive sustained adoption.
+
+TRAINING EFFECTIVENESS MEASUREMENT
+Training outcomes are measured through:
+- Kirkpatrick Level 1 (Reaction): Post-session satisfaction surveys (target ≥4.0/5.0)
+- Kirkpatrick Level 2 (Learning): Assessment scores (target ≥80% pass rate)
+- Kirkpatrick Level 3 (Behaviour): Post-go-live adoption metrics (login rates, feature utilisation, support ticket volume trends)
+- Kirkpatrick Level 4 (Results): Contribution to business outcome KPIs measured at 30, 60, and 90 days post-go-live
+
+ONGOING TRAINING SUPPORT
+We provide post-go-live training support during the hypercare period and beyond:
+- Refresher sessions for complex or infrequently used functionality
+- New feature training aligned to each product release
+- New starter training packages maintained for ongoing BAU onboarding
+- Annual training content review and update service available under managed service arrangements

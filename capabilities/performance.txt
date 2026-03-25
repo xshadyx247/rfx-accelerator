@@ -1,1 +1,76 @@
-Our solution is optimized for high performance with low latency and efficient resource utilization. Performance is continuously monitored and tuned for optimal results.
+PERFORMANCE — POLICIES, REQUIREMENTS & CAPABILITIES
+====================================================
+
+OVERVIEW
+Performance engineering is embedded throughout our design, build, and operations lifecycle. We do not treat performance as an afterthought — it is a first-class non-functional requirement captured at the outset of every engagement, designed into architecture, validated through structured testing, and continuously monitored in production. Our goal is to deliver systems that are not merely functional but fast, efficient, and capable of sustaining performance under peak load and long-term growth.
+
+PERFORMANCE REQUIREMENTS & BENCHMARKING
+Performance requirements are formalised at project initiation and agreed with client stakeholders in a Non-Functional Requirements (NFR) specification. Standard metrics captured include:
+
+  Response Time:
+  - Page / API response time targets (e.g. P95 ≤ 500ms for interactive web requests; P99 ≤ 2s)
+  - Target set per transaction type and user-facing criticality
+
+  Throughput:
+  - Transactions per second (TPS) / requests per second (RPS) under normal and peak load conditions
+  - Peak load scenarios defined based on business calendar and seasonal patterns
+
+  Concurrency:
+  - Number of simultaneous active users or sessions the system must support
+  - Separate targets for normal operating load and maximum surge capacity
+
+  Resource Efficiency:
+  - CPU and memory utilisation targets at defined load levels (e.g. ≤70% CPU at peak expected load, leaving headroom for spikes)
+  - Storage I/O (IOPS, throughput) targets for database-intensive workloads
+
+  Scalability Limits:
+  - Maximum load at which the system remains within SLA thresholds before horizontal scaling is triggered
+
+PERFORMANCE ENGINEERING IN DESIGN
+Performance is designed in — not bolted on — through:
+- Cloud-native auto-scaling configurations (horizontal and vertical) tuned to workload patterns
+- Caching strategies at every applicable tier: CDN (Cloudflare, CloudFront, Akamai), application cache (Redis, Memcached), database query cache
+- Database optimisation: query plan analysis, index design, connection pooling, read replica offloading, and partitioning for large datasets
+- Asynchronous processing for non-interactive workloads to decouple user experience from backend throughput
+- Content delivery optimisation: image compression, lazy loading, minification, HTTP/2 and HTTP/3 where supported
+- Efficient API design: pagination, field projection (GraphQL), response compression (gzip/Brotli)
+
+PERFORMANCE TESTING
+A structured performance testing programme is executed before every major production release:
+
+  Load Testing:
+  - Simulates expected normal and peak concurrent user volumes
+  - Validates system behaviour and response times under sustained load
+  - Tools: Apache JMeter, Gatling, k6, Locust, Azure Load Testing
+
+  Stress Testing:
+  - Pushes the system beyond expected peak load to identify the breaking point and failure mode
+  - Validates graceful degradation and auto-scaling response
+
+  Soak / Endurance Testing:
+  - Sustained load over extended periods (typically 4–8 hours) to identify memory leaks, connection pool exhaustion, and gradual performance degradation
+
+  Spike Testing:
+  - Sudden, sharp load increases simulating flash-crowd events (e.g. product launches, marketing campaign triggers)
+
+  Baseline Testing:
+  - Establishes a performance baseline at project inception and after each major release, enabling regression detection
+
+Performance test results — including charts, P50/P95/P99 response times, throughput, and error rates — are documented in test reports reviewed at release governance gates.
+
+PRODUCTION PERFORMANCE MANAGEMENT
+- Continuous Application Performance Monitoring (APM): Datadog, Dynatrace, New Relic, or platform-native tools
+- Database slow-query monitoring with automated alerting on query regressions
+- Real User Monitoring (RUM) capturing actual end-user experience metrics
+- Synthetic monitoring validating response times from external probe locations
+- Performance budgets enforced in CI/CD pipelines (e.g. Lighthouse CI for web performance, automated API latency regression tests)
+
+CAPACITY PLANNING
+Quarterly capacity reviews assess utilisation trends against projected business growth to ensure infrastructure is right-sized — avoiding both under-provisioning (performance risk) and over-provisioning (cost waste). FinOps and performance engineering practices are aligned to ensure cost efficiency without compromising SLA.
+
+PERFORMANCE SLOs
+Service Level Objectives for performance are documented and tracked:
+- API P95 response time: ≤ 500ms (configurable per API)
+- Web page Time to Interactive (TTI): ≤ 3 seconds on standard broadband
+- Batch job completion: within agreed processing window
+SLO burn rate alerting triggers proactive investigation before breach occurs.
